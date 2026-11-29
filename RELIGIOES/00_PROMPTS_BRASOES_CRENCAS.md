@@ -73,16 +73,16 @@ Emblema heráldico centralizado esculpido em metal forjado em alto-relevo: exclu
 
 ---
 
-## 6. 🏛️ O Claustro (`#38bdf8` — Apenas a Corrente de Sete Metais, o Braseiro de Carvão e o Livro Aberto)
+## 6. 🏛️ O Claustro (`#38bdf8` — Apenas a Corrente de Sete Metais e o Livro Aberto)
 
 ### Prompt (Inglês — Recomendado para Midjourney / Flux / DALL-E)
 ```text
-A circular ceremonial chain forged from seven distinct metallic links (iron, silver, gold, bronze, copper, steel, and lead) encircling a glowing subterranean coal brazier in antique copper at the center and an open chiselled metallic tome resting at the base of the ring, intricate dark medieval metalwork, dramatic cold steel and ember rim lighting, centered heraldic emblem isolated on a pure pitch-black background (#000000), no tower, no drafting compass, no shield frame, no cloth, dark medieval low-fantasy aesthetic, hyper-detailed metalwork, 1:1 aspect ratio
+A circular ceremonial chain forged from seven distinct metallic links (iron, silver, gold, bronze, copper, steel, and lead) with an open chiselled metallic tome resting at the base of the ring, empty pure black interior inside the chain ring, intricate dark medieval metalwork, dramatic cold steel rim lighting, centered heraldic emblem isolated on a pure pitch-black background (#000000), no tower, no brazier, no coal, no drafting compass, no shield frame, no cloth, dark medieval low-fantasy aesthetic, hyper-detailed metalwork, 1:1 aspect ratio
 ```
 
 ### Prompt (Português)
 ```text
-Emblema heráldico centralizado em metal forjado em alto-relevo: uma corrente circular de sete elos forjados em metais distintos (ferro, prata, ouro, bronze, cobre, aço e chumbo) envolvendo ao centro um braseiro subterrâneo de carvão em brasa em cobre antigo e, na base do anel, um tomo aberto esculpido em metal cinzelado. Sem torre e sem compasso, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo ao redor, sem tecido, proporção quadrada 1:1.
+Emblema heráldico centralizado em metal forjado em alto-relevo: exclusivamente uma corrente circular de sete elos forjados em metais distintos (ferro, prata, ouro, bronze, cobre, aço e chumbo) tendo na base do anel um tomo aberto esculpido em metal cinzelado. Sem torre, sem bacia de carvão e sem compasso, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo ao redor, sem tecido, proporção quadrada 1:1.
 ```
 
 ---
