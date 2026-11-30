@@ -1,0 +1,1995 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aerthel — Estúdio de Árvore Genealógica & Matriz de Sangue</title>
+  <style>
+    :root {
+      --bg-dark: #07090d;
+      --bg-panel: #0e131a;
+      --bg-card: #141b24;
+      --bg-input: #090d12;
+      --border: #243040;
+      --border-gold: #8c6d3b;
+      --gold: #d4af37;
+      --gold-soft: #e5c96b;
+      --text: #e2e8f0;
+      --text-muted: #8b9bb4;
+      --danger: #ef4444;
+      --success: #10b981;
+      --warning: #f59e0b;
+      --info: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg-dark);
+      color: var(--text);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    /* Header */
+    header {
+      background: linear-gradient(180deg, #111722 0%, #0b0f17 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 6px;
+      background: #161d2a;
+      border: 1px solid var(--border-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      color: var(--gold);
+    }
+    .brand-title {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+    .brand-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .year-box {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+    }
+    .year-box input {
+      width: 64px;
+      background: transparent;
+      border: none;
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 13px;
+      text-align: center;
+      outline: none;
+    }
+    .save-status {
+      font-size: 11px;
+      padding: 4px 9px;
+      border-radius: 99px;
+      background: #0d281e;
+      color: #34d399;
+      border: 1px solid #065f46;
+    }
+    /* Navigation Tabs */
+    nav.tabs {
+      background: #0b0f16;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      padding: 0 18px;
+      gap: 4px;
+    }
+    .tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      padding: 11px 16px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      transition: all 0.15s;
+    }
+    .tab-btn:hover { color: var(--text); background: #111823; }
+    .tab-btn.active {
+      color: var(--gold);
+      border-bottom-color: var(--gold);
+      background: #121a26;
+    }
+    .badge-count {
+      background: #1e293b;
+      color: #cbd5e1;
+      font-size: 10.5px;
+      padding: 1px 6px;
+      border-radius: 10px;
+    }
+    .tab-btn.active .badge-count {
+      background: #3b2f13;
+      color: var(--gold-soft);
+    }
+    /* Main Workspace */
+    main {
+      flex: 1;
+      overflow: hidden;
+      display: flex;
+    }
+    .tab-pane {
+      display: none;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+    .tab-pane.active {
+      display: flex;
+    }
+    /* Split Layout: Form Left, List/Table Right */
+    .split-view {
+      display: flex;
+      width: 100%;
+      height: 100%;
+    }
+    .form-panel {
+      width: 410px;
+      min-width: 380px;
+      background: var(--bg-panel);
+      border-right: 1px solid var(--border);
+      padding: 16px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .list-panel {
+      flex: 1;
+      padding: 18px;
+      overflow-y: auto;
+      background: var(--bg-dark);
+    }
+    .panel-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+    label {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    input[type="text"], input[type="number"], select, textarea {
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 7px 10px;
+      border-radius: 5px;
+      font-size: 12.5px;
+      font-family: inherit;
+      outline: none;
+    }
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--gold);
+    }
+    textarea {
+      resize: vertical;
+      min-height: 62px;
+    }
+    .color-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    input[type="color"] {
+      width: 36px;
+      height: 32px;
+      border: 1px solid var(--border);
+      background: var(--bg-input);
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .btn {
+      background: #1e293b;
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 7px 13px;
+      border-radius: 5px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.15s;
+    }
+    .btn:hover { background: #283548; }
+    .btn-primary {
+      background: linear-gradient(180deg, #b89128 0%, #8e6d16 100%);
+      color: #07090d;
+      border-color: #d4af37;
+      font-weight: 700;
+    }
+    .btn-primary:hover { filter: brightness(1.1); }
+    .btn-danger {
+      background: #3b1219;
+      color: #fca5a5;
+      border-color: #7f1d1d;
+    }
+    .btn-danger:hover { background: #581822; }
+    .btn-row {
+      display: flex;
+      gap: 8px;
+      margin-top: 6px;
+    }
+    /* Cards & Tables */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .entity-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      position: relative;
+    }
+    .entity-card-header {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+    .crest-thumb {
+      width: 48px;
+      height: 48px;
+      border-radius: 6px;
+      background: #040608;
+      border: 1px solid #334155;
+      object-fit: cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+    .entity-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+    .entity-sub {
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .tag {
+      font-size: 10.5px;
+      padding: 2px 7px;
+      border-radius: 4px;
+      background: #0b111a;
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+    }
+    .empty-state {
+      margin-top: 50px;
+      text-align: center;
+      color: var(--text-muted);
+      padding: 40px;
+      border: 1px dashed var(--border);
+      border-radius: 10px;
+      max-width: 540px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .empty-state h3 {
+      color: var(--gold);
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+    .empty-state p {
+      font-size: 12.5px;
+      line-height: 1.5;
+    }
+    /* Tree Canvas View */
+    .tree-layout {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      position: relative;
+    }
+    .tree-toolbar {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      z-index: 10;
+      background: rgba(14, 19, 26, 0.94);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+    }
+    .tree-inspector {
+      width: 340px;
+      background: var(--bg-panel);
+      border-left: 1px solid var(--border);
+      padding: 15px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    #treeCanvasContainer {
+      flex: 1;
+      height: 100%;
+      background: radial-gradient(circle at center, #0e1520 0%, #06080c 100%);
+      overflow: hidden;
+      position: relative;
+      cursor: grab;
+    }
+    #treeCanvasContainer:active { cursor: grabbing; }
+    /* Matrix & Guidance Table */
+    .matrix-container {
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+    }
+    table.data-table th, table.data-table td {
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      text-align: left;
+    }
+    table.data-table th {
+      background: #0f1622;
+      color: var(--gold);
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 11px;
+    }
+    .alert-box {
+      padding: 10px 13px;
+      border-radius: 6px;
+      font-size: 12px;
+      border: 1px solid;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .alert-warn { background: #291d07; border-color: #92400e; color: #fcd34d; }
+    .alert-err { background: #2c0b11; border-color: #991b1b; color: #fca5a5; }
+    .alert-ok { background: #08241b; border-color: #065f46; color: #6ee7b7; }
+    .blood-bar {
+      display: flex;
+      height: 10px;
+      border-radius: 5px;
+      overflow: hidden;
+      background: #090d12;
+      border: 1px solid #334155;
+      margin-top: 4px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="brand-icon">⚜️</div>
+      <div>
+        <div class="brand-title">Aerthel — Matriz Genealógica & Sangue</div>
+        <div class="brand-sub">Ferramenta de Construção de Linhagens, Casamentos, Casas e Crenças</div>
+      </div>
+    </div>
+    <div class="header-controls">
+      <div class="year-box">
+        <span>Ano de Referência (Presente):</span>
+        <input type="number" id="currentYearInput" value="590" onchange="updateCurrentYear(this.value)" />
+      </div>
+      <span id="saveBadge" class="save-status">● Salvo no Disco</span>
+      <button class="btn" onclick="exportMarkdownReport()">📄 Exportar Resumo (.md)</button>
+      <button class="btn" onclick="exportJSON()">💾 Backup (.json)</button>
+      <button class="btn" onclick="document.getElementById('importFile').click()">📂 Importar (.json)</button>
+      <input type="file" id="importFile" accept=".json" style="display:none" onchange="importJSON(event)" />
+      <button class="btn btn-danger" onclick="resetDatabase()">🗑️ Zerar Tudo</button>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab-btn active" onclick="switchTab('tab-houses', this)">
+      🏰 1. Casas <span class="badge-count" id="count-houses">0</span>
+    </button>
+    <button class="tab-btn" onclick="switchTab('tab-beliefs', this)">
+      ⛪ 2. Crenças & Ordens <span class="badge-count" id="count-beliefs">0</span>
+    </button>
+    <button class="tab-btn" onclick="switchTab('tab-chars', this)">
+      👑 3. Personagens <span class="badge-count" id="count-chars">0</span>
+    </button>
+    <button class="tab-btn" onclick="switchTab('tab-unions', this)">
+      💍 4. Casamentos & Laços <span class="badge-count" id="count-unions">0</span>
+    </button>
+    <button class="tab-btn" onclick="switchTab('tab-tree', this)">
+      🌳 5. Árvore Genealógica Visual
+    </button>
+    <button class="tab-btn" onclick="switchTab('tab-matrix', this)">
+      🧬 6. Matriz de Sangue & Orientador de Lore
+    </button>
+  </nav>
+
+  <main>
+    <!-- ================= ABA 1: CASAS ================= -->
+    <section id="tab-houses" class="tab-pane active">
+      <div class="split-view">
+        <div class="form-panel">
+          <div class="panel-title">
+            <span id="houseFormTitle">Cadastrar Nova Casa</span>
+            <button class="btn" style="padding:3px 8px;font-size:11px;" onclick="resetHouseForm()">Limpar</button>
+          </div>
+          <input type="hidden" id="house_id" />
+          <div class="form-grid">
+            <div class="form-group full">
+              <label>Nome da Casa *</label>
+              <input type="text" id="house_name" placeholder="Ex.: Kazimir, Grenfall, Kargard..." />
+            </div>
+            <div class="form-group">
+              <label>Nível na Pirâmide</label>
+              <select id="house_tier">
+                <option value="Nível 1 — A Coroa">Nível 1 — A Coroa</option>
+                <option value="Nível 2 — Casa Soberana">Nível 2 — Casa Soberana</option>
+                <option value="Nível 3A — Grande Pilar">Nível 3A — Grande Pilar</option>
+                <option value="Nível 3B — Maior Regional">Nível 3B — Maior Regional</option>
+                <option value="Nível 4 — Casa Menor">Nível 4 — Casa Menor</option>
+                <option value="Nível 5 — Sem Terra">Nível 5 — Sem Terra</option>
+                <option value="Nível Especial — Estrangeira">Nível Especial — Estrangeira</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Casa Suserana (Vassala de)</label>
+              <select id="house_overlord">
+                <option value="">-- Independente / Sem Suserano --</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Sede / Fortaleza</label>
+              <input type="text" id="house_seat" placeholder="Ex.: Ruthless, Vermer..." />
+            </div>
+            <div class="form-group">
+              <label>Região / Bloco</label>
+              <input type="text" id="house_region" placeholder="Ex.: Norte, Centro-Sul..." />
+            </div>
+            <div class="form-group">
+              <label>Crença / Ordem Tradicional</label>
+              <select id="house_belief">
+                <option value="">-- Nenhuma definida --</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Cor Heráldica</label>
+              <div class="color-row">
+                <input type="color" id="house_color" value="#d4af37" />
+                <input type="text" id="house_color_hex" value="#d4af37" style="width:90px" oninput="document.getElementById('house_color').value=this.value" />
+              </div>
+            </div>
+            <div class="form-group full">
+              <label>Lema da Casa</label>
+              <input type="text" id="house_motto" placeholder="Lema ou máxima ancestral..." />
+            </div>
+            <div class="form-group full">
+              <label>Brasão / Emblema (Imagem Opcional)</label>
+              <input type="file" id="house_crest_file" accept="image/*" onchange="handleImageUpload(event, 'house_crest_data')" />
+              <input type="hidden" id="house_crest_data" />
+            </div>
+            <div class="form-group full">
+              <label>Traços de Sangue, Origem & Notas</label>
+              <textarea id="house_notes" placeholder="Características físicas da linhagem, origem (plebeia, ancestral, ramificação), regras de sucessão..."></textarea>
+            </div>
+          </div>
+          <div class="btn-row">
+            <button class="btn btn-primary" style="flex:1" onclick="saveHouse()">💾 Salvar Casa</button>
+          </div>
+        </div>
+        <div class="list-panel">
+          <div class="panel-title">
+            <span>Casas Cadastradas</span>
+            <input type="text" id="searchHouses" placeholder="🔍 Filtrar casas..." style="width:220px" oninput="renderHouses()" />
+          </div>
+          <div id="housesContainer"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABA 2: CRENÇAS & ORDENS ================= -->
+    <section id="tab-beliefs" class="tab-pane">
+      <div class="split-view">
+        <div class="form-panel">
+          <div class="panel-title">
+            <span id="beliefFormTitle">Cadastrar Crença ou Ordem</span>
+            <button class="btn" style="padding:3px 8px;font-size:11px;" onclick="resetBeliefForm()">Limpar</button>
+          </div>
+          <input type="hidden" id="belief_id" />
+          <div class="form-grid">
+            <div class="form-group full">
+              <label>Nome da Crença / Seita / Ordem *</label>
+              <input type="text" id="belief_name" placeholder="Ex.: Eclésia Áurea, Eclésia Antiga, Sami..." />
+            </div>
+            <div class="form-group full">
+              <label>Grau no Eixo Transversal</label>
+              <select id="belief_grade">
+                <option value="Grau I — Grande Teocracia Política">Grau I — Grande Teocracia Política</option>
+                <option value="Grau II — Ordem de Corte e Bastidores">Grau II — Ordem de Corte e Bastidores</option>
+                <option value="Grau III — Crença Livre da Terra e do Povo">Grau III — Crença Livre da Terra e do Povo</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Sede Principal</label>
+              <input type="text" id="belief_seat" placeholder="Ex.: Basílica do Solstício..." />
+            </div>
+            <div class="form-group">
+              <label>Cor Simbólica</label>
+              <input type="color" id="belief_color" value="#d4af37" />
+            </div>
+            <div class="form-group full">
+              <label>Restrição Matrimonial / Regra de Sangue</label>
+              <select id="belief_marriage_rule">
+                <option value="livre">Aceita casamentos com outras crenças</option>
+                <option value="exige_conversao">Exige conversão / rebatismo do cônjuge</option>
+                <option value="endogamica">Condena casamento fora da própria fé</option>
+                <option value="celibato">Exige celibato / renúncia ao sobrenome (ex.: Claustro/Ordem)</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label>Emblema (Imagem Opcional)</label>
+              <input type="file" id="belief_crest_file" accept="image/*" onchange="handleImageUpload(event, 'belief_crest_data')" />
+              <input type="hidden" id="belief_crest_data" />
+            </div>
+            <div class="form-group full">
+              <label>Doutrina, Ritos & Influência nas Casas</label>
+              <textarea id="belief_notes" placeholder="Como essa crença afeta casamentos, política e herdeiros..."></textarea>
+            </div>
+          </div>
+          <div class="btn-row">
+            <button class="btn btn-primary" style="flex:1" onclick="saveBelief()">💾 Salvar Crença / Ordem</button>
+          </div>
+        </div>
+        <div class="list-panel">
+          <div class="panel-title"><span>Crenças & Ordens Cadastradas</span></div>
+          <div id="beliefsContainer"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABA 3: PERSONAGENS ================= -->
+    <section id="tab-chars" class="tab-pane">
+      <div class="split-view">
+        <div class="form-panel">
+          <div class="panel-title">
+            <span id="charFormTitle">Cadastrar Personagem</span>
+            <button class="btn" style="padding:3px 8px;font-size:11px;" onclick="resetCharForm()">Limpar</button>
+          </div>
+          <input type="hidden" id="char_id" />
+          <div class="form-grid">
+            <div class="form-group full">
+              <label>Nome do Personagem *</label>
+              <input type="text" id="char_name" placeholder="Ex.: Haldor, Lyra, Vaelar, Julian..." />
+            </div>
+            <div class="form-group">
+              <label>Casa de Nascimento *</label>
+              <select id="char_birth_house">
+                <option value="">-- Sem Casa / Plebeu --</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Casa Atual (Se mudou no casamento)</label>
+              <select id="char_current_house">
+                <option value="">-- Mesma de Nascimento --</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Sexo</label>
+              <select id="char_gender">
+                <option value="M">Masculino (♂)</option>
+                <option value="F">Feminino (♀)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Geração na Árvore (1 = Mais Antiga)</label>
+              <input type="number" id="char_gen" value="1" min="1" max="30" />
+            </div>
+            <div class="form-group">
+              <label>Título / Papel na Casa</label>
+              <input type="text" id="char_title" placeholder="Ex.: Patriarca, Herdeiro, Consorte..." />
+            </div>
+            <div class="form-group">
+              <label>Crença / Ordem Pessoal</label>
+              <select id="char_belief">
+                <option value="">-- Segue a da Casa --</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Ano de Nascimento</label>
+              <input type="number" id="char_birth_year" placeholder="Ex.: 545" />
+            </div>
+            <div class="form-group">
+              <label>Status de Vida</label>
+              <select id="char_status" onchange="toggleDeathFields()">
+                <option value="vivo">🟢 Vivo no Presente</option>
+                <option value="morto">💀 Morto</option>
+                <option value="desaparecido">❓ Desaparecido / Exilado</option>
+              </select>
+            </div>
+            <div class="form-group" id="deathYearGroup" style="display:none">
+              <label>Ano da Morte</label>
+              <input type="number" id="char_death_year" placeholder="Ex.: 292" />
+            </div>
+            <div class="form-group" id="deathCauseGroup" style="display:none">
+              <label>Causa da Morte</label>
+              <input type="text" id="char_death_cause" placeholder="Ex.: Guerra, Veneno, Velhice..." />
+            </div>
+            <div class="form-group">
+              <label>Pai Biológico</label>
+              <select id="char_father">
+                <option value="">-- Fundador / Desconhecido --</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Mãe Biológica</label>
+              <select id="char_mother">
+                <option value="">-- Fundadora / Desconhecida --</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label>Condição de Filiação / Legitimidade</label>
+              <select id="char_legitimacy">
+                <option value="legitimo">Filho(a) Legítimo(a)</option>
+                <option value="bastardo">Bastardo(a) Não Legitimado(a)</option>
+                <option value="legitimado">Bastardo(a) Legitimado(a)</option>
+                <option value="adotivo">Adotivo(a) / Pupilo(a) / Refém</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label>Traços Físicos, Personalidade & História</label>
+              <textarea id="char_notes" placeholder="Aparência herdada, cicatrizes, ambições, segredos..."></textarea>
+            </div>
+          </div>
+          <div class="btn-row">
+            <button class="btn btn-primary" style="flex:1" onclick="saveCharacter()">💾 Salvar Personagem</button>
+          </div>
+        </div>
+        <div class="list-panel">
+          <div class="panel-title">
+            <span>Personagens Cadastrados</span>
+            <div style="display:flex;gap:8px;">
+              <select id="filterCharHouse" onchange="renderCharacters()" style="width:180px">
+                <option value="">Todas as Casas</option>
+              </select>
+              <input type="text" id="searchChars" placeholder="🔍 Buscar nome..." style="width:180px" oninput="renderCharacters()" />
+            </div>
+          </div>
+          <div id="charsContainer"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABA 4: CASAMENTOS & LAÇOS ================= -->
+    <section id="tab-unions" class="tab-pane">
+      <div class="split-view">
+        <div class="form-panel">
+          <div class="panel-title">
+            <span id="unionFormTitle">Registrar Casamento / União</span>
+            <button class="btn" style="padding:3px 8px;font-size:11px;" onclick="resetUnionForm()">Limpar</button>
+          </div>
+          <input type="hidden" id="union_id" />
+          <div class="form-grid">
+            <div class="form-group full">
+              <label>Cônjuge / Pessoa A *</label>
+              <select id="union_p1"></select>
+            </div>
+            <div class="form-group full">
+              <label>Cônjuge / Pessoa B *</label>
+              <select id="union_p2"></select>
+            </div>
+            <div class="form-group">
+              <label>Tipo de Vínculo</label>
+              <select id="union_type">
+                <option value="Casamento Dinástico">💍 Casamento Dinástico Oficial</option>
+                <option value="Prometidos / Noivado">📜 Prometidos / Contrato de Noivado</option>
+                <option value="Casamento Secreto">🕯️ Casamento Secreto</option>
+                <option value="Amantes / Caso">🔥 Amantes / Bastardia</option>
+                <option value="Casamento Forçado / Tributo">⛓️ Casamento Forçado / Dívida</option>
+                <option value="Anulado / Viúvo">⚰️ Dissolvido / Viúvo(a)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Ano da União</label>
+              <input type="number" id="union_year" placeholder="Ex.: 563" />
+            </div>
+            <div class="form-group full">
+              <label>Celebrado sob o Rito de qual Crença?</label>
+              <select id="union_belief">
+                <option value="">-- Rito Civil / Não Especificado --</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label>Motivo Político, Dote & Consequências</label>
+              <textarea id="union_notes" placeholder="O que esse casamento comprou? Tratado de paz, acesso a minas, traição..."></textarea>
+            </div>
+          </div>
+          <div class="btn-row">
+            <button class="btn btn-primary" style="flex:1" onclick="saveUnion()">💾 Salvar União</button>
+          </div>
+        </div>
+        <div class="list-panel">
+          <div class="panel-title"><span>Casamentos, Noivados & Laços Registrados</span></div>
+          <div id="unionsContainer"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABA 5: ÁRVORE GENEALÓGICA VISUAL ================= -->
+    <section id="tab-tree" class="tab-pane">
+      <div class="tree-layout">
+        <div class="tree-toolbar">
+          <label>Filtrar Linhagem por Casa:</label>
+          <select id="treeFilterHouse" onchange="drawGenealogyTree()" style="width:190px">
+            <option value="">🌐 Mostrar Todas as Casas</option>
+          </select>
+          <button class="btn" onclick="resetTreeZoom()">🎯 Centralizar Árvore</button>
+          <button class="btn" onclick="autoComputeGenerations()">📐 Recalcular Gerações pelos Pais</button>
+          <span style="font-size:11px;color:var(--text-muted)">Dica: Arraste o fundo para mover · Roda do mouse para Zoom · Clique em um personagem para inspecionar ou adicionar filhos</span>
+        </div>
+        <div id="treeCanvasContainer">
+          <canvas id="treeCanvas"></canvas>
+        </div>
+        <div class="tree-inspector" id="treeInspector">
+          <div class="panel-title"><span>Inspetor de Linhagem</span></div>
+          <div id="inspectorContent" style="font-size:12.5px;color:var(--text-muted);line-height:1.5;">
+            Clique em qualquer personagem na árvore ao lado para ver sua composição de sangue (% de cada Casa), pais, cônjuges, filhos e atalhos rápidos para gerar descendentes.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABA 6: MATRIZ DE SANGUE & ORIENTADOR ================= -->
+    <section id="tab-matrix" class="tab-pane">
+      <div class="matrix-container">
+        <div class="panel-title"><span>🧭 Orientador de Coerência da Lore & Alertas Dinásticos</span></div>
+        <div id="loreAlertsContainer" style="display:flex;flex-direction:column;gap:8px;"></div>
+
+        <div class="panel-title" style="margin-top:10px;"><span>🧬 Matriz de Alianças Matrimoniais (Casa × Casa)</span></div>
+        <div id="houseMatrixContainer" style="overflow-x:auto;"></div>
+
+        <div class="panel-title" style="margin-top:10px;"><span>🩸 Tabela de Composição de Sangue por Personagem (%)</span></div>
+        <div id="bloodTableContainer" style="overflow-x:auto;"></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // =========================================================================
+    // ESTADO DO BANCO DE DADOS (INICIA 100% VAZIO, SEM NADA POPULADO)
+    // =========================================================================
+    let db = {
+      meta: { currentYear: 590 },
+      houses: [],
+      beliefs: [],
+      characters: [],
+      unions: []
+    };
+
+    let selectedTreeCharId = null;
+    let camX = 60, camY = 80, camZoom = 1.0;
+    let isDraggingTree = false, dragStartX = 0, dragStartY = 0;
+    let renderedNodes = [];
+
+    function uid(prefix) {
+      return prefix + "_" + Date.now().toString(36) + "_" + Math.random().toString(36).substring(2, 6);
+    }
+
+    // =========================================================================
+    // PERSISTÊNCIA LOCAL (BACKEND C# HTTP OU LOCALSTORAGE FALLBACK)
+    // =========================================================================
+    async function loadDatabase() {
+      try {
+        const res = await fetch('/api/db');
+        if (res.ok) {
+          const data = await res.json();
+          if (data && Array.isArray(data.houses)) {
+            db = data;
+          }
+        }
+      } catch (e) {
+        const local = localStorage.getItem('aerthel_genealogia_db');
+        if (local) {
+          try { db = JSON.parse(local); } catch (_) {}
+        }
+      }
+      if (!db.meta) db.meta = { currentYear: 590 };
+      document.getElementById('currentYearInput').value = db.meta.currentYear || 590;
+      refreshAllViews();
+    }
+
+    async function persistDatabase() {
+      localStorage.setItem('aerthel_genealogia_db', JSON.stringify(db));
+      const badge = document.getElementById('saveBadge');
+      badge.textContent = '● Salvando...';
+      try {
+        await fetch('/api/db', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(db, null, 2)
+        });
+        badge.textContent = '● Salvo em aerthel_genealogia_db.json';
+      } catch (e) {
+        badge.textContent = '● Salvo Localmente';
+      }
+    }
+
+    function updateCurrentYear(val) {
+      db.meta.currentYear = parseInt(val, 10) || 590;
+      persistDatabase();
+      refreshAllViews();
+    }
+
+    // =========================================================================
+    // CÁLCULO RECURSIVO DE SANGUE (% DE CADA CASA NAS VEIAS DO PERSONAGEM)
+    // =========================================================================
+    function getBloodComposition(charId, visited = new Set()) {
+      if (!charId || visited.has(charId)) return {};
+      visited.add(charId);
+      const ch = db.characters.find(c => c.id === charId);
+      if (!ch) return {};
+
+      const father = ch.fatherId ? db.characters.find(c => c.id === ch.fatherId) : null;
+      const mother = ch.motherId ? db.characters.find(c => c.id === ch.motherId) : null;
+
+      // Fundador(a) sem pais cadastrados: 100% da sua Casa de Nascimento (ou "Plebeu/Sem Casa")
+      if (!father && !mother) {
+        const hName = getHouseName(ch.birthHouseId) || 'Sangue Plebeu / Sem Casa';
+        return { [hName]: 100 };
+      }
+
+      const fComp = father ? getBloodComposition(father.id, new Set(visited)) : { [getHouseName(ch.birthHouseId) || 'Desconhecido']: 100 };
+      const mComp = mother ? getBloodComposition(mother.id, new Set(visited)) : { [getHouseName(ch.birthHouseId) || 'Desconhecido']: 100 };
+
+      const result = {};
+      for (const [k, v] of Object.entries(fComp)) {
+        result[k] = (result[k] || 0) + v * 0.5;
+      }
+      for (const [k, v] of Object.entries(mComp)) {
+        result[k] = (result[k] || 0) + v * 0.5;
+      }
+      return result;
+    }
+
+    function getHouseName(hId) {
+      if (!hId) return '';
+      const h = db.houses.find(x => x.id === hId);
+      return h ? h.name : '';
+    }
+    function getHouseColor(hId) {
+      const h = db.houses.find(x => x.id === hId);
+      return h ? (h.color || '#d4af37') : '#64748b';
+    }
+    function getBeliefName(bId) {
+      if (!bId) return '';
+      const b = db.beliefs.find(x => x.id === bId);
+      return b ? b.name : '';
+    }
+
+    // =========================================================================
+    // UPLOAD DE IMAGEM (CONVERTE PARA BASE64 COMPACTO)
+    // =========================================================================
+    function handleImageUpload(event, targetHiddenId) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const img = new Image();
+        img.onload = function() {
+          const canvas = document.createElement('canvas');
+          const maxDim = 220;
+          let w = img.width, h = img.height;
+          if (w > h && w > maxDim) { h = Math.round(h * maxDim / w); w = maxDim; }
+          else if (h >= w && h > maxDim) { w = Math.round(w * maxDim / h); h = maxDim; }
+          canvas.width = w; canvas.height = h;
+          const ctx = canvas.getContext('2d');
+          ctx.drawImage(img, 0, 0, w, h);
+          document.getElementById(targetHiddenId).value = canvas.toDataURL('image/jpeg', 0.85);
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    // =========================================================================
+    // 1. CRUD DE CASAS
+    // =========================================================================
+    function saveHouse() {
+      const name = document.getElementById('house_name').value.trim();
+      if (!name) { alert('Informe o nome da Casa.'); return; }
+      const id = document.getElementById('house_id').value || uid('house');
+      const obj = {
+        id,
+        name,
+        tier: document.getElementById('house_tier').value,
+        overlordId: document.getElementById('house_overlord').value,
+        seat: document.getElementById('house_seat').value.trim(),
+        region: document.getElementById('house_region').value.trim(),
+        beliefId: document.getElementById('house_belief').value,
+        color: document.getElementById('house_color').value,
+        motto: document.getElementById('house_motto').value.trim(),
+        crest: document.getElementById('house_crest_data').value,
+        notes: document.getElementById('house_notes').value.trim()
+      };
+      const idx = db.houses.findIndex(x => x.id === id);
+      if (idx >= 0) db.houses[idx] = obj;
+      else db.houses.push(obj);
+
+      resetHouseForm();
+      persistDatabase();
+      refreshAllViews();
+    }
+
+    function editHouse(id) {
+      const h = db.houses.find(x => x.id === id);
+      if (!h) return;
+      document.getElementById('houseFormTitle').textContent = 'Editando Casa ' + h.name;
+      document.getElementById('house_id').value = h.id;
+      document.getElementById('house_name').value = h.name;
+      document.getElementById('house_tier').value = h.tier || 'Nível 4 — Casa Menor';
+      document.getElementById('house_overlord').value = h.overlordId || '';
+      document.getElementById('house_seat').value = h.seat || '';
+      document.getElementById('house_region').value = h.region || '';
+      document.getElementById('house_belief').value = h.beliefId || '';
+      document.getElementById('house_color').value = h.color || '#d4af37';
+      document.getElementById('house_color_hex').value = h.color || '#d4af37';
+      document.getElementById('house_motto').value = h.motto || '';
+      document.getElementById('house_crest_data').value = h.crest || '';
+      document.getElementById('house_notes').value = h.notes || '';
+    }
+
+    function deleteHouse(id) {
+      if (!confirm('Excluir esta Casa?')) return;
+      db.houses = db.houses.filter(x => x.id !== id);
+      persistDatabase();
+      refreshAllViews();
+    }
+
+    function resetHouseForm() {
+      document.getElementById('houseFormTitle').textContent = 'Cadastrar Nova Casa';
+      document.getElementById('house_id').value = '';
+      document.getElementById('house_name').value = '';
+      document.getElementById('house_seat').value = '';
+      document.getElementById('house_region').value = '';
+      document.getElementById('house_motto').value = '';
+      document.getElementById('house_crest_file').value = '';
+      document.getElementById('house_crest_data').value = '';
+      document.getElementById('house_notes').value = '';
+    }
+
+    function renderHouses() {
+      const q = (document.getElementById('searchHouses').value || '').toLowerCase();
+      const cont = document.getElementById('housesContainer');
+      const list = db.houses.filter(h => h.name.toLowerCase().includes(q) || (h.region || '').toLowerCase().includes(q));
+      if (list.length === 0) {
+        cont.innerHTML = `<div class="empty-state">
+          <h3>Nenhuma Casa Cadastrada</h3>
+          <p>O banco está 100% limpo como solicitado. Use o formulário à esquerda para criar as Casas que desejar trabalhar na árvore genealógica.</p>
+        </div>`;
+        return;
+      }
+      cont.innerHTML = `<div class="cards-grid">` + list.map(h => {
+        const overlord = getHouseName(h.overlordId);
+        const belief = getBeliefName(h.beliefId);
+        const memberCount = db.characters.filter(c => c.birthHouseId === h.id || c.currentHouseId === h.id).length;
+        const crestHtml = h.crest
+          ? `<img src="${h.crest}" class="crest-thumb" style="border-color:${h.color}" />`
+          : `<div class="crest-thumb" style="border-color:${h.color};color:${h.color}">🛡️</div>`;
+        return `<div class="entity-card" style="border-top: 3px solid ${h.color}">
+          <div class="entity-card-header">
+            ${crestHtml}
+            <div>
+              <div class="entity-title">Casa ${h.name}</div>
+              <div class="entity-sub">${h.tier}</div>
+            </div>
+          </div>
+          ${h.motto ? `<div style="font-size:11.5px;font-style:italic;color:var(--gold-soft)">"${h.motto}"</div>` : ''}
+          <div class="tag-row">
+            ${h.seat ? `<span class="tag">🏰 ${h.seat}</span>` : ''}
+            ${h.region ? `<span class="tag">🗺️ ${h.region}</span>` : ''}
+            ${overlord ? `<span class="tag">👑 Suserano: ${overlord}</span>` : ''}
+            ${belief ? `<span class="tag">⛪ ${belief}</span>` : ''}
+            <span class="tag">👥 ${memberCount} membros</span>
+          </div>
+          ${h.notes ? `<div style="font-size:11.5px;color:var(--text-muted)">${h.notes}</div>` : ''}
+          <div class="btn-row" style="margin-top:auto">
+            <button class="btn" onclick="editHouse('${h.id}')">✏️ Editar</button>
+            <button class="btn btn-danger" onclick="deleteHouse('${h.id}')">🗑️</button>
+          </div>
+        </div>`;
+      }).join('') + `</div>`;
+    }
+
+    // =========================================================================
+    // 2. CRUD DE CRENÇAS & ORDENS
+    // =========================================================================
+    function saveBelief() {
+      const name = document.getElementById('belief_name').value.trim();
+      if (!name) { alert('Informe o nome da Crença ou Ordem.'); return; }
+      const id = document.getElementById('belief_id').value || uid('belief');
+      const obj = {
+        id,
+        name,
+        grade: document.getElementById('belief_grade').value,
+        seat: document.getElementById('belief_seat').value.trim(),
+        color: document.getElementById('belief_color').value,
+        marriageRule: document.getElementById('belief_marriage_rule').value,
+        crest: document.getElementById('belief_crest_data').value,
+        notes: document.getElementById('belief_notes').value.trim()
+      };
+      const idx = db.beliefs.findIndex(x => x.id === id);
+      if (idx >= 0) db.beliefs[idx] = obj;
+      else db.beliefs.push(obj);
+
+      resetBeliefForm();
+      persistDatabase();
+      refreshAllViews();
+    }
+
+    function editBelief(id) {
+      const b = db.beliefs.find(x => x.id === id);
+      if (!b) return;
+      document.getElementById('beliefFormTitle').textContent = 'Editando ' + b.name;
+      document.getElementById('belief_id').value = b.id;
+      document.getElementById('belief_name').value = b.name;
+      document.getElementById('belief_grade').value = b.grade;
+      document.getElementById('belief_seat').value = b.seat || '';
+      document.getElementById('belief_color').value = b.color || '#d4af37';
+      document.getElementById('belief_marriage_rule').value = b.marriageRule || 'livre';
+      document.getElementById('belief_crest_data').value = b.crest || '';
+      document.getElementById('belief_notes').value = b.notes || '';
+    }
+
+    function deleteBelief(id) {
+      if (!confirm('Excluir esta Crença/Ordem?')) return;
+      db.beliefs = db.beliefs.filter(x => x.id !== id);
+      persistDatabase();
+      refreshAllViews();
+    }
+
+    function resetBeliefForm() {
+      document.getElementById('beliefFormTitle').textContent = 'Cadastrar Crença ou Ordem';
+      document.getElementById('belief_id').value = '';
+      document.getElementById('belief_name').value = '';
+      document.getElementById('belief_seat').value = '';
+      document.getElementById('belief_crest_file').value = '';
+      document.getElementById('belief_crest_data').value = '';
+      document.getElementById('belief_notes').value = '';
+    }
+
+    function renderBeliefs() {
+      const cont = document.getElementById('beliefsContainer');
+      if (db.beliefs.length === 0) {
+        cont.innerHTML = `<div class="empty-state">
+          <h3>Nenhuma Crença ou Ordem Cadastrada</h3>
+          <p>Cadastre aqui as Crenças, Seitas ou Ordens para vincular às Casas, Personagens e Ritos de Casamento.</p>
+        </div>`;
+        return;
+      }
+      const ruleLabels = {
+        livre: '✅ Aceita casamentos mistos',
+        exige_conversao: '⚠️ Exige conversão do cônjuge',
+        endogamica: '⛔ Condena casamento fora da fé',
+        celibato: '🔒 Exige celibato / renúncia dinástica'
+      };
+      cont.innerHTML = `<div class="cards-grid">` + db.beliefs.map(b => {
+        const crestHtml = b.crest
+          ? `<img src="${b.crest}" class="crest-thumb" style="border-color:${b.color}" />`
+          : `<div class="crest-thumb" style="border-color:${b.color};color:${b.color}">⛪</div>`;
+        return `<div class="entity-card" style="border-top: 3px solid ${b.color}">
+          <div class="entity-card-header">
+            ${crestHtml}
+            <div>
+              <div class="entity-title">${b.name}</div>
+              <div class="entity-sub">${b.grade}</div>
+            </div>
+          </div>
+          <div class="tag-row">
+            ${b.seat ? `<span class="tag">🏛️ ${b.seat}</span>` : ''}
+            <span class="tag">${ruleLabels[b.marriageRule] || b.marriageRule}</span>
+          </div>
+          ${b.notes ? `<div style="font-size:11.5px;color:var(--text-muted)">${b.notes}</div>` : ''}
+          <div class="btn-row" style="margin-top:auto">
+            <button class="btn" onclick="editBelief('${b.id}')">✏️ Editar</button>
+            <button class="btn btn-danger" onclick="deleteBelief('${b.id}')">🗑️</button>
+          </div>
+        </div>`;
+      }).join('') + `</div>`;
+    }
+
+    // =========================================================================
+    // 3. CRUD DE PERSONAGENS
+    // =========================================================================
+    function toggleDeathFields() {
+      const st = document.getElementById('char_status').value;
+      const show = (st === 'morto');
+      document.getElementById('deathYearGroup').style.display = show ? 'flex' : 'none';
+      document.getElementById('deathCauseGroup').style.display = show ? 'flex' : 'none';
+    }
+
+    function saveCharacter() {
+      const name = document.getElementById('char_name').value.trim();
+      if (!name) { alert('Informe o nome do Personagem.'); return; }
+      const id = document.getElementById('char_id').value || uid('char');
+      const birthHouseId = document.getElementById('char_birth_house').value;
+      const currentHouseId = document.getElementById('char_current_house').value || birthHouseId;
+      const fatherId = document.getElementById('char_father').value;
+      const motherId = document.getElementById('char_mother').value;
+
+      // Se tiver pai ou mãe e a geração for 1, sugere automaticamente max(gen_pai, gen_mae) + 1
+      let gen = parseInt(document.getElementById('char_gen').value, 10) || 1;
+      const fObj = db.characters.find(c => c.id === fatherId);
+      const mObj = db.characters.find(c => c.id === motherId);
+      if ((fObj || mObj) && !document.getElementById('char_id').value) {
+        const pGen = Math.max(fObj ? (fObj.gen || 1) : 0, mObj ? (mObj.gen || 1) : 0);
+        if (gen <= pGen) gen = pGen + 1;
+      }
+
+      const obj = {
+        id,
+        name,
+        birthHouseId,
+        currentHouseId,
+        gender: document.getElementById('char_gender').value,
+        gen,
+        title: document.getElementById('char_title').value.trim(),
+        beliefId: document.getElementById('char_belief').value,
+        birthYear: document.getElementById('char_birth_year').value ? parseInt(document.getElementById('char_birth_year').value, 10) : null,
+        status: document.getElementById('char_status').value,
+        deathYear: document.getElementById('char_death_year').value ? parseInt(document.getElementById('char_death_year').value, 10) : null,
+        deathCause: document.getElementById('char_death_cause').value.trim(),
+        fatherId,
+        motherId,
+        legitimacy: document.getElementById('char_legitimacy').value,
+        notes: document.getElementById('char_notes').value.trim()
+      };
+      const idx = db.characters.findIndex(x => x.id === id);
+      if (idx >= 0) db.characters[idx] = obj;
+      else db.characters.push(obj);
+
+      resetCharForm();
+      persistDatabase();
+      refreshAllViews();
+    }
+
+    function editCharacter(id) {
+      const c = db.characters.find(x => x.id === id);
+      if (!c) return;
+      document.getElementById('charFormTitle').textContent = 'Editando ' + c.name;
+      document.getElementById('char_id').value = c.id;
+      document.getElementById('char_name').value = c.name;
+      document.getElementById('char_birth_house').value = c.birthHouseId || '';
+      document.getElementById('char_current_house').value = (c.currentHouseId && c.currentHouseId !== c.birthHouseId) ? c.currentHouseId : '';
+      document.getElementById('char_gender').value = c.gender || 'M';
+      document.getElementById('char_gen').value = c.gen || 1;
+      document.getElementById('char_title').value = c.title || '';
+      document.getElementById('char_belief').value = c.beliefId || '';
+      document.getElementById('char_birth_year').value = c.birthYear !== null ? c.birthYear : '';
+      document.getElementById('char_status').value = c.status || 'vivo';
+      document.getElementById('char_death_year').value = c.deathYear !== null ? c.deathYear : '';
+      document.getElementById('char_death_cause').value = c.deathCause || '';
+      document.getElementById('char_father').value = c.fatherId || '';
+      document.getElementById('char_mother').value = c.motherId || '';
+      document.getElementById('char_legitimacy').value = c.legitimacy || 'legitimo';
+      document.getElementById('char_notes').value = c.notes || '';
+      toggleDeathFields();
+    }
+
+    function deleteCharacter(id) {
+      if (!confirm('Excluir este Personagem?')) return;
+      db.characters = db.characters.filter(x => x.id !== id);
+      db.unions = db.unions.filter(u => u.p1Id !== id && u.p2Id !== id);
+      persistDatabase();
+      refreshAllViews();
+    }
+
+    function resetCharForm() {
+      document.getElementById('charFormTitle').textContent = 'Cadastrar Personagem';
+      document.getElementById('char_id').value = '';
+      document.getElementById('char_name').value = '';
+      document.getElementById('char_title').value = '';
+      document.getElementById('char_birth_year').value = '';
+      document.getElementById('char_status').value = 'vivo';
+      document.getElementById('char_death_year').value = '';
+      document.getElementById('char_death_cause').value = '';
+      document.getElementById('char_father').value = '';
+      document.getElementById('char_mother').value = '';
+      document.getElementById('char_legitimacy').value = 'legitimo';
+      document.getElementById('char_notes').value = '';
+      toggleDeathFields();
+    }
+
+    function formatAgeInfo(c) {
+      const refYear = db.meta.currentYear || 590;
+      if (c.status === 'morto') {
+        if (c.birthYear !== null && c.deathYear !== null) {
+          return `💀 ${c.birthYear}–${c.deathYear} (Morreu aos ${c.deathYear - c.birthYear} anos${c.deathCause ? ': ' + c.deathCause : ''})`;
+        }
+        return `💀 Morto${c.deathCause ? ' (' + c.deathCause + ')' : ''}`;
+      }
+      if (c.birthYear !== null) {
+        return `🟢 Nasc. ${c.birthYear} (${refYear - c.birthYear} anos no Ano ${refYear})`;
+      }
+      return c.status === 'vivo' ? '🟢 Vivo' : '❓ Desaparecido';
+    }
+
+    function renderCharacters() {
+      const q = (document.getElementById('searchChars').value || '').toLowerCase();
+      const fHouse = document.getElementById('filterCharHouse').value;
+      const cont = document.getElementById('charsContainer');
+      const list = db.characters.filter(c => {
+        if (fHouse && c.birthHouseId !== fHouse && c.currentHouseId !== fHouse) return false;
+        return c.name.toLowerCase().includes(q) || (c.title || '').toLowerCase().includes(q);
+      });
+      if (list.length === 0) {
+        cont.innerHTML = `<div class="empty-state">
+          <h3>Nenhum Personagem Cadastrado</h3>
+          <p>Cadastre patriarcas, matriarcas, filhos e bastardos no painel à esquerda. O sistema calculará automaticamente a composição genética (% de sangue de cada Casa) e montará a árvore visual.</p>
+        </div>`;
+        return;
+      }
+      cont.innerHTML = `<div class="cards-grid">` + list.map(c => {
+        const bHouse = getHouseName(c.birthHouseId) || 'Sem Casa';
+        const cHouse = getHouseName(c.currentHouseId);
+        const col = getHouseColor(c.birthHouseId);
+        const father = db.characters.find(x => x.id === c.fatherId);
+        const mother = db.characters.find(x => x.id === c.motherId);
+        const blood = getBloodComposition(c.id);
+        const bloodStr = Object.entries(blood).map(([k, v]) => `${k}: ${Math.round(v)}%`).join(' · ');
+
+        return `<div class="entity-card" style="border-left: 4px solid ${col}">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+            <div>
+              <div class="entity-title">${c.gender === 'F' ? '♀' : '♂'} ${c.name} ${bHouse !== 'Sem Casa' ? bHouse : ''}</div>
+              <div class="entity-sub">${c.title || 'Membro da Linhagem'} · Geração ${c.gen || 1}</div>
+            </div>
+            <span class="tag">${c.legitimacy}</span>
+          </div>
+          <div style="font-size:11.5px;color:#cbd5e1">${formatAgeInfo(c)}</div>
+          <div class="tag-row">
+            <span class="tag">🏠 Nasc.: ${bHouse}</span>
+            ${cHouse && cHouse !== bHouse ? `<span class="tag">💍 Casa Atual: ${cHouse}</span>` : ''}
+            ${father ? `<span class="tag">👨 Pai: ${father.name}</span>` : ''}
+            ${mother ? `<span class="tag">👩 Mãe: ${mother.name}</span>` : ''}
+          </div>
+          <div style="font-size:11px;color:var(--gold-soft);background:#090d14;padding:5px 8px;border-radius:4px;">
+            🩸 <strong>Sangue:</strong> ${bloodStr}
+          </div>
+          ${c.notes ? `<div style="font-size:11.5px;color:var(--text-muted)">${c.notes}</div>` : ''}
+          <div class="btn-row" style="margin-top:auto">
+            <button class="btn" onclick="editCharacter('${c.id}')">✏️ Editar</button>
+            <button class="btn" onclick="quickAddChildFrom('${c.id}')">👶 +Filho(a)</button>
+            <button class="btn btn-danger" onclick="deleteCharacter('${c.id}')">🗑️</button>
+          </div>
+        </div>`;
+      }).join('') + `</div>`;
+    }
+
+    function quickAddChildFrom(parentId) {
+      const parent = db.characters.find(c => c.id === parentId);
+      if (!parent) return;
+      switchTab('tab-chars', document.querySelectorAll('.tab-btn')[2]);
+      resetCharForm();
+      document.getElementById('char_birth_house').value = parent.currentHouseId || parent.birthHouseId || '';
+      document.getElementById('char_gen').value = (parent.gen || 1) + 1;
+      if (parent.gender === 'M') {
+        document.getElementById('char_father').value = parent.id;
+        // Procura esposa nas uniões
+        const u = db.unions.find(x => x.p1Id === parent.id || x.p2Id === parent.id);
+        if (u) {
+          const spouseId = u.p1Id === parent.id ? u.p2Id : u.p1Id;
+          document.getElementById('char_mother').value = spouseId;
+        }
+      } else {
+        document.getElementById('char_mother').value = parent.id;
+        const u = db.unions.find(x => x.p1Id === parent.id || x.p2Id === parent.id);
+        if (u) {
+          const spouseId = u.p1Id === parent.id ? u.p2Id : u.p1Id;
+          document.getElementById('char_father').value = spouseId;
+        }
+      }
+      document.getElementById('char_name').focus();
+    }
+
+    // =========================================================================
+    // 4. CRUD DE CASAMENTOS & LAÇOS
+    // =========================================================================
+    function saveUnion() {
+      const p1Id = document.getElementById('union_p1').value;
+      const p2Id = document.getElementById('union_p2').value;
+      if (!p1Id || !p2Id || p1Id === p2Id) {
+        alert('Selecione dois personagens distintos para registrar a união.');
+        return;
+      }
+      const id = document.getElementById('union_id').value || uid('union');
+      const obj = {
+        id,
+        p1Id,
+        p2Id,
+        type: document.getElementById('union_type').value,
+        year: document.getElementById('union_year').value ? parseInt(document.getElementById('union_year').value, 10) : null,
+        beliefId: document.getElementById('union_belief').value,
+        notes: document.getElementById('union_notes').value.trim()
+      };
+      const idx = db.unions.findIndex(x => x.id === id);
+      if (idx >= 0) db.unions[idx] = obj;
+      else db.unions.push(obj);
+
+      resetUnionForm();
+      persistDatabase();
+      refreshAllViews();
+    }
+
+    function deleteUnion(id) {
+      if (!confirm('Remover esta união?')) return;
+      db.unions = db.unions.filter(x => x.id !== id);
+      persistDatabase();
+      refreshAllViews();
+    }
+
+    function resetUnionForm() {
+      document.getElementById('unionFormTitle').textContent = 'Registrar Casamento / União';
+      document.getElementById('union_id').value = '';
+      document.getElementById('union_year').value = '';
+      document.getElementById('union_notes').value = '';
+    }
+
+    function renderUnions() {
+      const cont = document.getElementById('unionsContainer');
+      if (db.unions.length === 0) {
+        cont.innerHTML = `<div class="empty-state">
+          <h3>Nenhum Casamento ou Laço Registrado</h3>
+          <p>Una personagens de diferentes Casas (ou da mesma Casa) para construir a teia de alianças de Aerthel.</p>
+        </div>`;
+        return;
+      }
+      cont.innerHTML = `<div class="cards-grid">` + db.unions.map(u => {
+        const p1 = db.characters.find(c => c.id === u.p1Id);
+        const p2 = db.characters.find(c => c.id === u.p2Id);
+        const h1 = p1 ? getHouseName(p1.birthHouseId) : '?';
+        const h2 = p2 ? getHouseName(p2.birthHouseId) : '?';
+        const belief = getBeliefName(u.beliefId);
+        const children = db.characters.filter(c =>
+          (c.fatherId === u.p1Id && c.motherId === u.p2Id) ||
+          (c.fatherId === u.p2Id && c.motherId === u.p1Id)
+        );
+        return `<div class="entity-card" style="border-top: 3px solid var(--gold)">
+          <div class="entity-title">${p1 ? p1.name : '?'} (${h1 || 'Sem Casa'}) ❤️ ${p2 ? p2.name : '?'} (${h2 || 'Sem Casa'})</div>
+          <div class="entity-sub">${u.type} ${u.year ? '· Ano ' + u.year : ''}</div>
+          <div class="tag-row">
+            ${belief ? `<span class="tag">⛪ Rito: ${belief}</span>` : ''}
+            <span class="tag">👶 ${children.length} filho(s): ${children.map(x => x.name).join(', ') || 'Nenhum'}</span>
+          </div>
+          ${u.notes ? `<div style="font-size:11.5px;color:var(--text-muted)">${u.notes}</div>` : ''}
+          <div class="btn-row" style="margin-top:auto">
+            <button class="btn btn-danger" onclick="deleteUnion('${u.id}')">🗑️ Excluir União</button>
+          </div>
+        </div>`;
+      }).join('') + `</div>`;
+    }
+
+    // =========================================================================
+    // 5. ÁRVORE GENEALÓGICA VISUAL INTERATIVA (CANVAS)
+    // =========================================================================
+    function autoComputeGenerations() {
+      let changed = true;
+      let iter = 0;
+      while (changed && iter < 30) {
+        changed = false;
+        iter++;
+        for (const c of db.characters) {
+          const f = db.characters.find(x => x.id === c.fatherId);
+          const m = db.characters.find(x => x.id === c.motherId);
+          const targetGen = Math.max(f ? (f.gen || 1) : 0, m ? (m.gen || 1) : 0) + 1;
+          if ((f || m) && c.gen !== targetGen) {
+            c.gen = targetGen;
+            changed = true;
+          }
+        }
+        // Alinha cônjuges na mesma geração
+        for (const u of db.unions) {
+          const p1 = db.characters.find(x => x.id === u.p1Id);
+          const p2 = db.characters.find(x => x.id === u.p2Id);
+          if (p1 && p2 && (p1.gen || 1) !== (p2.gen || 1)) {
+            const maxG = Math.max(p1.gen || 1, p2.gen || 1);
+            p1.gen = maxG; p2.gen = maxG;
+            changed = true;
+          }
+        }
+      }
+      persistDatabase();
+      refreshAllViews();
+    }
+
+    function resetTreeZoom() {
+      camX = 60; camY = 75; camZoom = 1.0;
+      drawGenealogyTree();
+    }
+
+    function drawGenealogyTree() {
+      const container = document.getElementById('treeCanvasContainer');
+      const canvas = document.getElementById('treeCanvas');
+      if (!container || !canvas) return;
+      canvas.width = container.clientWidth || 900;
+      canvas.height = container.clientHeight || 600;
+      const ctx = canvas.getContext('2d');
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      const fHouse = document.getElementById('treeFilterHouse').value;
+      let chars = db.characters;
+      if (fHouse) {
+        // Inclui membros da casa + seus pais, cônjuges e filhos diretos
+        const coreIds = new Set(chars.filter(c => c.birthHouseId === fHouse || c.currentHouseId === fHouse).map(c => c.id));
+        db.unions.forEach(u => {
+          if (coreIds.has(u.p1Id)) coreIds.add(u.p2Id);
+          if (coreIds.has(u.p2Id)) coreIds.add(u.p1Id);
+        });
+        chars.forEach(c => {
+          if (coreIds.has(c.id)) {
+            if (c.fatherId) coreIds.add(c.fatherId);
+            if (c.motherId) coreIds.add(c.motherId);
+          }
+        });
+        chars = chars.filter(c => coreIds.has(c.id));
+      }
+
+      if (chars.length === 0) {
+        ctx.fillStyle = '#8b9bb4';
+        ctx.font = '14px Segoe UI';
+        ctx.textAlign = 'center';
+        ctx.fillText('A árvore genealógica está vazia. Cadastre Casas e Personagens nas abas 1 e 3 para visualizar a linhagem.', canvas.width / 2, canvas.height / 2);
+        return;
+      }
+
+      ctx.save();
+      ctx.translate(camX, camY);
+      ctx.scale(camZoom, camZoom);
+
+      // Agrupa personagens por Geração (linha vertical) e ordena cônjuges lado a lado
+      const gens = {};
+      chars.forEach(c => {
+        const g = c.gen || 1;
+        if (!gens[g]) gens[g] = [];
+        gens[g].push(c);
+      });
+
+      const sortedGenKeys = Object.keys(gens).map(Number).sort((a, b) => a - b);
+      const nodeW = 185, nodeH = 74, gapX = 50, gapY = 125;
+      const posMap = {};
+      renderedNodes = [];
+
+      sortedGenKeys.forEach((gKey, rowIdx) => {
+        const rowChars = gens[gKey];
+        // Ordena para colocar cônjuges adjacentes
+        const ordered = [];
+        const placed = new Set();
+        rowChars.forEach(c => {
+          if (placed.has(c.id)) return;
+          ordered.push(c);
+          placed.add(c.id);
+          db.unions.forEach(u => {
+            const spId = u.p1Id === c.id ? u.p2Id : (u.p2Id === c.id ? u.p1Id : null);
+            if (spId && !placed.has(spId)) {
+              const sp = rowChars.find(x => x.id === spId);
+              if (sp) { ordered.push(sp); placed.add(sp.id); }
+            }
+          });
+        });
+
+        // Rótulo da Geração à esquerda
+        const y = rowIdx * (nodeH + gapY) + 30;
+        ctx.fillStyle = '#d4af37';
+        ctx.font = 'bold 11px Segoe UI';
+        ctx.textAlign = 'left';
+        ctx.fillText(`GERAÇÃO ${gKey}`, 0, y + nodeH / 2);
+
+        ordered.forEach((c, colIdx) => {
+          const x = 105 + colIdx * (nodeW + gapX);
+          posMap[c.id] = { x, y, w: nodeW, h: nodeH, char: c };
+          renderedNodes.push(posMap[c.id]);
+        });
+      });
+
+      // 1. Desenha linhas de Casamento / União
+      db.unions.forEach(u => {
+        const n1 = posMap[u.p1Id];
+        const n2 = posMap[u.p2Id];
+        if (n1 && n2) {
+          ctx.strokeStyle = '#d4af37';
+          ctx.lineWidth = 2.2;
+          ctx.setLineDash(u.type.includes('Amantes') || u.type.includes('Secreto') ? [5, 4] : []);
+          ctx.beginPath();
+          const yMid = (n1.y + n2.y) / 2 + nodeH / 2;
+          ctx.moveTo(n1.x + nodeW / 2, n1.y + nodeH / 2);
+          ctx.lineTo(n2.x + nodeW / 2, n2.y + nodeH / 2);
+          ctx.stroke();
+          ctx.setLineDash([]);
+
+          // Ícone de aliança no ponto médio
+          const mx = (n1.x + n2.x + nodeW) / 2;
+          ctx.fillStyle = '#0e131a';
+          ctx.beginPath();
+          ctx.arc(mx, yMid, 11, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.strokeStyle = '#d4af37';
+          ctx.stroke();
+          ctx.fillStyle = '#f8fafc';
+          ctx.font = '11px Segoe UI';
+          ctx.textAlign = 'center';
+          ctx.fillText('💍', mx, yMid + 4);
+        }
+      });
+
+      // 2. Desenha linhas de Filiação (Pais -> Filhos)
+      chars.forEach(c => {
+        const childNode = posMap[c.id];
+        if (!childNode) return;
+        const fNode = c.fatherId ? posMap[c.fatherId] : null;
+        const mNode = c.motherId ? posMap[c.motherId] : null;
+        if (!fNode && !mNode) return;
+
+        let startX, startY;
+        if (fNode && mNode) {
+          startX = (fNode.x + mNode.x + nodeW) / 2;
+          startY = (fNode.y + mNode.y) / 2 + nodeH / 2 + 11;
+        } else {
+          const pNode = fNode || mNode;
+          startX = pNode.x + nodeW / 2;
+          startY = pNode.y + nodeH;
+        }
+
+        const endX = childNode.x + nodeW / 2;
+        const endY = childNode.y;
+        const midY = startY + (endY - startY) * 0.52;
+
+        ctx.strokeStyle = c.legitimacy === 'bastardo' ? '#f59e0b' : '#64748b';
+        ctx.lineWidth = 1.8;
+        ctx.setLineDash(c.legitimacy === 'bastardo' ? [4, 4] : []);
+        ctx.beginPath();
+        ctx.moveTo(startX, startY);
+        ctx.lineTo(startX, midY);
+        ctx.lineTo(endX, midY);
+        ctx.lineTo(endX, endY);
+        ctx.stroke();
+        ctx.setLineDash([]);
+      });
+
+      // 3. Desenha os Cartões dos Personagens
+      renderedNodes.forEach(n => {
+        const c = n.char;
+        const hColor = getHouseColor(c.birthHouseId);
+        const hName = getHouseName(c.birthHouseId) || 'Sem Casa';
+        const isSelected = (c.id === selectedTreeCharId);
+
+        // Fundo do cartão
+        ctx.fillStyle = isSelected ? '#1c2636' : '#131a24';
+        ctx.strokeStyle = isSelected ? '#d4af37' : hColor;
+        ctx.lineWidth = isSelected ? 3 : 1.8;
+        ctx.beginPath();
+        ctx.roundRect(n.x, n.y, n.w, n.h, 7);
+        ctx.fill();
+        ctx.stroke();
+
+        // Faixa lateral da cor da Casa de Nascimento
+        ctx.fillStyle = hColor;
+        ctx.beginPath();
+        ctx.roundRect(n.x, n.y, 6, n.h, [7, 0, 0, 7]);
+        ctx.fill();
+
+        // Nome e Casa
+        ctx.fillStyle = '#f8fafc';
+        ctx.font = 'bold 12.5px Segoe UI';
+        ctx.textAlign = 'left';
+        const genderSym = c.gender === 'F' ? '♀' : '♂';
+        ctx.fillText(`${genderSym} ${c.name}`, n.x + 14, n.y + 21);
+
+        ctx.fillStyle = hColor;
+        ctx.font = 'bold 10.5px Segoe UI';
+        ctx.fillText(`Casa ${hName}`, n.x + 14, n.y + 37);
+
+        // Título e Status/Idade
+        ctx.fillStyle = '#94a3b8';
+        ctx.font = '10px Segoe UI';
+        const refYear = db.meta.currentYear || 590;
+        let lifeTxt = c.status === 'morto' ? '💀 Morto' : '🟢 Vivo';
+        if (c.status === 'morto' && c.birthYear !== null && c.deathYear !== null) {
+          lifeTxt = `💀 ${c.birthYear}–${c.deathYear} (${c.deathYear - c.birthYear}a)`;
+        } else if (c.status === 'vivo' && c.birthYear !== null) {
+          lifeTxt = `🟢 ${refYear - c.birthYear} anos`;
+        }
+        ctx.fillText(`${c.title ? c.title + ' · ' : ''}${lifeTxt}`, n.x + 14, n.y + 53);
+
+        // Barra de composição genética (% de sangue de cada Casa) na base do cartão
+        const blood = getBloodComposition(c.id);
+        let bx = n.x + 14;
+        const barW = n.w - 24;
+        for (const [bHouseName, pct] of Object.entries(blood)) {
+          const bhObj = db.houses.find(h => h.name === bHouseName);
+          const bCol = bhObj ? bhObj.color : '#475569';
+          const segW = Math.max(2, (pct / 100) * barW);
+          ctx.fillStyle = bCol;
+          ctx.fillRect(bx, n.y + 61, segW, 5);
+          bx += segW;
+        }
+      });
+
+      ctx.restore();
+    }
+
+    // Eventos de Mouse no Canvas da Árvore
+    const treeCont = document.getElementById('treeCanvasContainer');
+    treeCont.addEventListener('mousedown', e => {
+      const rect = document.getElementById('treeCanvas').getBoundingClientRect();
+      const mx = (e.clientX - rect.left - camX) / camZoom;
+      const my = (e.clientY - rect.top - camY) / camZoom;
+
+      const clicked = renderedNodes.find(n => mx >= n.x && mx <= n.x + n.w && my >= n.y && my <= n.y + n.h);
+      if (clicked) {
+        selectedTreeCharId = clicked.char.id;
+        renderTreeInspector(clicked.char);
+        drawGenealogyTree();
+        return;
+      }
+      isDraggingTree = true;
+      dragStartX = e.clientX - camX;
+      dragStartY = e.clientY - camY;
+    });
+    window.addEventListener('mousemove', e => {
+      if (!isDraggingTree) return;
+      camX = e.clientX - dragStartX;
+      camY = e.clientY - dragStartY;
+      drawGenealogyTree();
+    });
+    window.addEventListener('mouseup', () => { isDraggingTree = false; });
+    treeCont.addEventListener('wheel', e => {
+      e.preventDefault();
+      const factor = e.deltaY < 0 ? 1.1 : 0.9;
+      camZoom = Math.min(2.5, Math.max(0.3, camZoom * factor));
+      drawGenealogyTree();
+    });
+
+    function renderTreeInspector(c) {
+      const box = document.getElementById('inspectorContent');
+      if (!c) return;
+      const bHouse = getHouseName(c.birthHouseId) || 'Sem Casa';
+      const blood = getBloodComposition(c.id);
+      const father = db.characters.find(x => x.id === c.fatherId);
+      const mother = db.characters.find(x => x.id === c.motherId);
+      const children = db.characters.filter(x => x.fatherId === c.id || x.motherId === c.id);
+      const unions = db.unions.filter(u => u.p1Id === c.id || u.p2Id === c.id);
+
+      box.innerHTML = `
+        <div style="font-size:15px;font-weight:700;color:#f8fafc;margin-bottom:4px;">${c.name} (${bHouse})</div>
+        <div style="font-size:12px;color:var(--gold);margin-bottom:10px;">${c.title || 'Membro'} · Geração ${c.gen || 1}</div>
+        <div style="margin-bottom:10px;">${formatAgeInfo(c)}</div>
+        <div style="background:#090d14;padding:10px;border-radius:6px;border:1px solid var(--border);margin-bottom:10px;">
+          <div style="font-weight:700;color:var(--gold-soft);margin-bottom:6px;">🩸 Composição de Sangue:</div>
+          ${Object.entries(blood).map(([k, v]) => `<div>• <strong>${k}:</strong> ${v.toFixed(1)}%</div>`).join('')}
+        </div>
+        <div style="margin-bottom:8px;"><strong>Pai:</strong> ${father ? father.name : 'Não cadastrado'}</div>
+        <div style="margin-bottom:8px;"><strong>Mãe:</strong> ${mother ? mother.name : 'Não cadastrada'}</div>
+        <div style="margin-bottom:8px;"><strong>Uniões (${unions.length}):</strong> ${unions.map(u => {
+          const spId = u.p1Id === c.id ? u.p2Id : u.p1Id;
+          const sp = db.characters.find(x => x.id === spId);
+          return sp ? `${sp.name} (${u.type})` : '';
+        }).join(', ') || 'Nenhuma'}</div>
+        <div style="margin-bottom:12px;"><strong>Filhos (${children.length}):</strong> ${children.map(x => x.name).join(', ') || 'Nenhum'}</div>
+        <div class="btn-row" style="flex-direction:column;">
+          <button class="btn btn-primary" onclick="quickAddChildFrom('${c.id}')">👶 Adicionar Filho(a) deste Personagem</button>
+          <button class="btn" onclick="switchTab('tab-chars', document.querySelectorAll('.tab-btn')[2]); editCharacter('${c.id}')">✏️ Editar Dados do Personagem</button>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 6. MATRIZ DE SANGUE & ORIENTADOR DE COERÊNCIA DA LORE
+    // =========================================================================
+    function renderMatrixAndGuidance() {
+      const alertsBox = document.getElementById('loreAlertsContainer');
+      const matrixBox = document.getElementById('houseMatrixContainer');
+      const bloodBox = document.getElementById('bloodTableContainer');
+      const alerts = [];
+
+      // 1. Checagens Automáticas de Coerência
+      db.houses.forEach(h => {
+        const livingHeirs = db.characters.filter(c =>
+          (c.birthHouseId === h.id || c.currentHouseId === h.id) && c.status === 'vivo'
+        );
+        if (livingHeirs.length === 0) {
+          alerts.push({ type: 'warn', text: `⚠️ <strong>Casa ${h.name}</strong> não possui nenhum membro vivo cadastrado no presente (risco de extinção dinástica).` });
+        }
+      });
+
+      db.characters.forEach(c => {
+        const f = db.characters.find(x => x.id === c.fatherId);
+        const m = db.characters.find(x => x.id === c.motherId);
+        if (c.birthYear !== null && f && f.birthYear !== null && (c.birthYear - f.birthYear < 13)) {
+          alerts.push({ type: 'err', text: `⛔ <strong>Inconsistência Cronológica:</strong> ${c.name} (nasc. ${c.birthYear}) nasceu quando seu pai ${f.name} (nasc. ${f.birthYear}) tinha apenas ${c.birthYear - f.birthYear} anos.` });
+        }
+        if (c.birthYear !== null && m && m.birthYear !== null && (c.birthYear - m.birthYear < 13 || c.birthYear - m.birthYear > 52)) {
+          alerts.push({ type: 'err', text: `⛔ <strong>Inconsistência Biológica:</strong> ${c.name} (nasc. ${c.birthYear}) nasceu quando sua mãe ${m.name} (nasc. ${m.birthYear}) tinha ${c.birthYear - m.birthYear} anos.` });
+        }
+        if (c.birthYear !== null && m && m.status === 'morto' && m.deathYear !== null && c.birthYear > m.deathYear) {
+          alerts.push({ type: 'err', text: `⛔ <strong>Inconsistência de Morte:</strong> ${c.name} nasceu no ano ${c.birthYear}, mas sua mãe ${m.name} morreu no ano ${m.deathYear}.` });
+        }
+        // Checa consanguinidade (pais com mesmo pai/mãe ou mesma casa fechada)
+        if (f && m && ((f.fatherId && f.fatherId === m.fatherId) || (f.motherId && f.motherId === m.motherId))) {
+          alerts.push({ type: 'warn', text: `🩸 <strong>Endogamia / Consanguinidade Direta:</strong> Os pais de ${c.name} (${f.name} e ${m.name}) são irmãos.` });
+        }
+      });
+
+      db.unions.forEach(u => {
+        const p1 = db.characters.find(x => x.id === u.p1Id);
+        const p2 = db.characters.find(x => x.id === u.p2Id);
+        if (p1 && p2) {
+          const b1Id = p1.beliefId || (db.houses.find(h => h.id === p1.birthHouseId) || {}).beliefId;
+          const b2Id = p2.beliefId || (db.houses.find(h => h.id === p2.birthHouseId) || {}).beliefId;
+          if (b1Id && b2Id && b1Id !== b2Id) {
+            const b1 = db.beliefs.find(b => b.id === b1Id);
+            const b2 = db.beliefs.find(b => b.id === b2Id);
+            if ((b1 && b1.marriageRule === 'endogamica') || (b2 && b2.marriageRule === 'endogamica')) {
+              alerts.push({ type: 'warn', text: `⛪ <strong>Tensão Religiosa:</strong> A união entre ${p1.name} (${b1 ? b1.name : ''}) e ${p2.name} (${b2 ? b2.name : ''}) viola a regra endogâmica de fé.` });
+            }
+          }
+        }
+      });
+
+      if (alerts.length === 0) {
+        alertsBox.innerHTML = `<div class="alert-box alert-ok">✅ Nenhuma inconsistência cronológica ou biológica encontrada até o momento. Conforme você cadastrar Casas, Personagens e Datas, o orientador apontará automaticamente choques de idade, riscos de extinção, endogamia e tensões de crença.</div>`;
+      } else {
+        alertsBox.innerHTML = alerts.map(a => `<div class="alert-box ${a.type === 'err' ? 'alert-err' : 'alert-warn'}">${a.text}</div>`).join('');
+      }
+
+      // 2. Matriz Casa x Casa
+      if (db.houses.length === 0) {
+        matrixBox.innerHTML = `<div style="color:var(--text-muted);font-size:12.5px;">Cadastre Casas na Aba 1 para gerar a matriz de cruzamentos entre famílias.</div>`;
+      } else {
+        let html = `<table class="data-table"><thead><tr><th>Casa \\ Casa</th>`;
+        db.houses.forEach(h => { html += `<th>${h.name}</th>`; });
+        html += `</tr></thead><tbody>`;
+        db.houses.forEach(hRow => {
+          html += `<tr><th>Casa ${hRow.name}</th>`;
+          db.houses.forEach(hCol => {
+            const count = db.unions.filter(u => {
+              const p1 = db.characters.find(c => c.id === u.p1Id);
+              const p2 = db.characters.find(c => c.id === u.p2Id);
+              if (!p1 || !p2) return false;
+              return (p1.birthHouseId === hRow.id && p2.birthHouseId === hCol.id) ||
+                     (p1.birthHouseId === hCol.id && p2.birthHouseId === hRow.id);
+            }).length;
+            const style = count > 0 ? 'background:#1e293b;color:#d4af37;font-weight:700;' : 'color:#475569;';
+            html += `<td style="text-align:center;${style}">${count > 0 ? count + ' união(ões)' : '—'}</td>`;
+          });
+          html += `</tr>`;
+        });
+        html += `</tbody></table>`;
+        matrixBox.innerHTML = html;
+      }
+
+      // 3. Tabela de Sangue por Personagem
+      if (db.characters.length === 0) {
+        bloodBox.innerHTML = `<div style="color:var(--text-muted);font-size:12.5px;">Cadastre Personagens na Aba 3 para calcular a matriz de pureza e mistura de sangue.</div>`;
+      } else {
+        let bHtml = `<table class="data-table"><thead><tr><th>Personagem</th><th>Geração</th><th>Casa de Nasc.</th><th>Pai</th><th>Mãe</th><th>Composição de Sangue (%)</th></tr></thead><tbody>`;
+        db.characters.forEach(c => {
+          const f = db.characters.find(x => x.id === c.fatherId);
+          const m = db.characters.find(x => x.id === c.motherId);
+          const blood = getBloodComposition(c.id);
+          const bStr = Object.entries(blood).map(([k, v]) => `<strong>${k}:</strong> ${v.toFixed(1)}%`).join(' · ');
+          bHtml += `<tr>
+            <td><strong>${c.name}</strong></td>
+            <td>Geração ${c.gen || 1}</td>
+            <td>${getHouseName(c.birthHouseId) || 'Sem Casa'}</td>
+            <td>${f ? f.name : '—'}</td>
+            <td>${m ? m.name : '—'}</td>
+            <td>${bStr}</td>
+          </tr>`;
+        });
+        bHtml += `</tbody></table>`;
+        bloodBox.innerHTML = bHtml;
+      }
+    }
+
+    // =========================================================================
+    // ATUALIZAÇÃO GERAL DE SELECTS E VIEWS
+    // =========================================================================
+    function refreshSelectOptions() {
+      const hOpts = db.houses.map(h => `<option value="${h.id}">Casa ${h.name} (${h.tier})</option>`).join('');
+      const bOpts = db.beliefs.map(b => `<option value="${b.id}">${b.name}</option>`).join('');
+      const males = db.characters.filter(c => c.gender === 'M').map(c => `<option value="${c.id}">${c.name} (${getHouseName(c.birthHouseId) || 'Sem Casa'} · Ger. ${c.gen || 1})</option>`).join('');
+      const females = db.characters.filter(c => c.gender === 'F').map(c => `<option value="${c.id}">${c.name} (${getHouseName(c.birthHouseId) || 'Sem Casa'} · Ger. ${c.gen || 1})</option>`).join('');
+      const allChars = db.characters.map(c => `<option value="${c.id}">${c.name} (${getHouseName(c.birthHouseId) || 'Sem Casa'} · Ger. ${c.gen || 1})</option>`).join('');
+
+      document.getElementById('house_overlord').innerHTML = `<option value="">-- Independente / Sem Suserano --</option>` + hOpts;
+      document.getElementById('house_belief').innerHTML = `<option value="">-- Nenhuma definida --</option>` + bOpts;
+      document.getElementById('char_birth_house').innerHTML = `<option value="">-- Sem Casa / Plebeu --</option>` + hOpts;
+      document.getElementById('char_current_house').innerHTML = `<option value="">-- Mesma de Nascimento --</option>` + hOpts;
+      document.getElementById('char_belief').innerHTML = `<option value="">-- Segue a da Casa --</option>` + bOpts;
+      document.getElementById('char_father').innerHTML = `<option value="">-- Fundador / Desconhecido --</option>` + males;
+      document.getElementById('char_mother').innerHTML = `<option value="">-- Fundadora / Desconhecida --</option>` + females;
+      document.getElementById('filterCharHouse').innerHTML = `<option value="">Todas as Casas</option>` + hOpts;
+      document.getElementById('treeFilterHouse').innerHTML = `<option value="">🌐 Mostrar Todas as Casas</option>` + hOpts;
+      document.getElementById('union_p1').innerHTML = `<option value="">-- Selecione Pessoa A --</option>` + allChars;
+      document.getElementById('union_p2').innerHTML = `<option value="">-- Selecione Pessoa B --</option>` + allChars;
+      document.getElementById('union_belief').innerHTML = `<option value="">-- Rito Civil / Não Especificado --</option>` + bOpts;
+    }
+
+    function refreshAllViews() {
+      document.getElementById('count-houses').textContent = db.houses.length;
+      document.getElementById('count-beliefs').textContent = db.beliefs.length;
+      document.getElementById('count-chars').textContent = db.characters.length;
+      document.getElementById('count-unions').textContent = db.unions.length;
+
+      refreshSelectOptions();
+      renderHouses();
+      renderBeliefs();
+      renderCharacters();
+      renderUnions();
+      drawGenealogyTree();
+      renderMatrixAndGuidance();
+    }
+
+    function switchTab(tabId, btn) {
+      document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById(tabId).classList.add('active');
+      if (btn) btn.classList.add('active');
+      if (tabId === 'tab-tree') setTimeout(drawGenealogyTree, 40);
+      if (tabId === 'tab-matrix') renderMatrixAndGuidance();
+    }
+
+    // =========================================================================
+    // EXPORTAÇÃO / IMPORTAÇÃO / RESET
+    // =========================================================================
+    function exportJSON() {
+      const blob = new Blob([JSON.stringify(db, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'aerthel_genealogia_db.json';
+      a.click();
+    }
+
+    function importJSON(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        try {
+          const data = JSON.parse(e.target.result);
+          if (data && Array.isArray(data.houses)) {
+            db = data;
+            persistDatabase();
+            refreshAllViews();
+          } else {
+            alert('Arquivo JSON inválido.');
+          }
+        } catch (err) {
+          alert('Erro ao ler JSON: ' + err.message);
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function exportMarkdownReport() {
+      let md = `# MATRIZ GENEALÓGICA & LINHAGENS DE AERTHEL (Ano de Referência: ${db.meta.currentYear})\n\n`;
+      md += `## 1. Casas Cadastradas (${db.houses.length})\n`;
+      db.houses.forEach(h => {
+        md += `- **Casa ${h.name}** (${h.tier}) · Sede: ${h.seat || '—'} · Suserano: ${getHouseName(h.overlordId) || 'Independente'} · Crença: ${getBeliefName(h.beliefId) || '—'}\n`;
+      });
+      md += `\n## 2. Personagens & Composição de Sangue (${db.characters.length})\n`;
+      db.characters.forEach(c => {
+        const blood = Object.entries(getBloodComposition(c.id)).map(([k, v]) => `${k} ${v.toFixed(1)}%`).join(', ');
+        const f = db.characters.find(x => x.id === c.fatherId);
+        const m = db.characters.find(x => x.id === c.motherId);
+        md += `- **${c.name}** (Casa ${getHouseName(c.birthHouseId) || 'Sem Casa'} · Geração ${c.gen || 1}) — ${formatAgeInfo(c)} · Pai: ${f ? f.name : '—'} | Mãe: ${m ? m.name : '—'} · Sangue: [${blood}]\n`;
+      });
+      md += `\n## 3. Casamentos & Alianças (${db.unions.length})\n`;
+      db.unions.forEach(u => {
+        const p1 = db.characters.find(x => x.id === u.p1Id);
+        const p2 = db.characters.find(x => x.id === u.p2Id);
+        md += `- **${p1 ? p1.name : '?'}** + **${p2 ? p2.name : '?'}** (${u.type}${u.year ? ', Ano ' + u.year : ''}) — ${u.notes || ''}\n`;
+      });
+      const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'RELATORIO_GENEALOGIA_AERTHEL.md';
+      a.click();
+    }
+
+    function resetDatabase() {
+      if (!confirm('Tem certeza que deseja ZERAR todas as Casas, Crenças, Personagens e Casamentos cadastrados?')) return;
+      db = { meta: { currentYear: 590 }, houses: [], beliefs: [], characters: [], unions: [] };
+      persistDatabase();
+      refreshAllViews();
+    }
+
+    window.addEventListener('resize', () => {
+      if (document.getElementById('tab-tree').classList.contains('active')) drawGenealogyTree();
+    });
+
+    loadDatabase();
+  </script>
+</body>
+</html>
