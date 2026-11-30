@@ -165,9 +165,13 @@ Desnorteada pelos corredores frios e desconhecidos dos fundos da fortaleza, sem 
 Os mastins de caça, grandes e famintos, farejaram de imediato o sangue fresco que escorria pelas coxas e pernas de Lyra. O maior deles avançou devagar na escuridão, encostando o focinho quente em sua pele e farejando o cheiro metálico. Lyra encostou as costas na pedra gelada e não recuou, não gritou, não ergueu as mãos. Quando os dentes do primeiro cão se fecharam em seu braço, ela não hesitou — apenas aceitou, fechando os olhos enquanto os outros avançavam sobre o sangue. Lyra Kazimir morreu aos **15 invernos e 22 dias**, encontrada ao amanhecer pelos tratadores.
 
 ### A Justiça do Lobo de Gelo e Ferro
-Haldor e Berck Kargard haviam acabado de retornar a Ruthless quando **Elys Freddom** e **Fiodor Prerwall** — que haviam ficado para trás fechando os últimos termos da escolta — irromperam no solar com a notícia trazida em cavalos exaustos. O vazio que nascera em Haldor no dia do casamento fechou-se em gelo absoluto. Haldor não chorou nem rugiu. Apenas fechou o tratado com um baque, vestiu a cota e disse:
+Haldor e Berck Kargard haviam acabado de retornar a Ruthless quando **Elys Freddom** e **Fiodor Prerwall** — que haviam ficado para trás fechando os últimos termos da escolta — irromperam no solar com a notícia trazida em cavalos exaustos.
 
-> *"Não há homem, nem deus, que me faça não matá-lo."*
+Antes que Haldor pudesse terminar de vestir a cota, **Berck Kargard** atravessou o salão como um aríete e acertou o rosto de Haldor com o punho fechado. O golpe derrubou o Protetor do Norte sobre a mesa de pedra. Os guardas da Casa Kazimir desembainharam as lâminas no mesmo segundo, mas Haldor ergueu a mão ensanguentada do chão: *"Ninguém se mexa."* Berck montou sobre o peito do próprio suserano e o espancou sem piedade — punho após punho no rosto, nas costelas, na boca — gritando com a voz rachada de fúria e luto: *"Você jurou no penhasco! Você jurou que nenhuma filha do Norte seria vendida! Você entregou a menina para aquele velho podre!"*
+
+Haldor não ergueu os braços para se defender. Não devolveu um único soco. Ficou ali no chão frio, cuspindo sangue e recebendo cada golpe como a única penitência honesta que o mundo ainda tinha para lhe dar, até que Elys Freddom e Fiodor Prerwall puxaram Berck pelos ombros. Quando Berck recuou, ofegante e com os nós dos dedos esfolados, Haldor levantou-se devagar, limpou o sangue do queixo com as costas da mão e olhou para o lorde de Basgard com olhos que já não tinham mais nada vivo dentro:
+
+> *"Acabou?"* perguntou Haldor, a voz seca e sem rancor. *"Então sele o cavalo. Não há homem, nem deus, que me faça não matá-lo."*
 
 Sem exército nem bandeiras, os quatro senhores do Norte (**Haldor Kazimir**, **Elys Freddom**, **Fiodor Prerwall** e **Berck Kargard**) cavalgaram dias sem trocar o grande corcel frísio de Haldor até os portões da fortaleza Thornwall.
 
