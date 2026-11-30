@@ -79,3 +79,20 @@
 | 75 | **Casa Zahhir** | NÍVEL 4 — CASA MENOR / SUB-VASSALA | Menor Vassala *(Suserano: Solayne)* | Oásis de Âmbar *(Oeste)* |
 | 76 | **Casa Zaydan** | NÍVEL 4 — CASA MENOR / SUB-VASSALA | Menor Vassala *(Suserano: Solayne)* | Porto de Al-Zaydan (Costa Marítima do Deserto) *(Oeste)* |
 | 77 | **Casa Zhouti** | NÍVEL ESPECIAL — POTÊNCIA ESTRANGEIRA | Potência Estrangeira *(Suserano: Autônoma / Sem Suserano Feudal)* | Império de Zhouti *(Estrangeiro)* |
+
+
+---
+
+# Eixo Transversal da Pirâmide — As 7 Crenças, Seitas e Ordens de Aerthel
+
+> Enquanto os **Níveis 1 a 5 das 77 Casas** operam por **Sangue, Feudo e Vassalagem Militar**, o **Eixo Transversal das Crenças e Ordens** atravessa todas as regiões do continente com mecânicas de **Fé, Influência de Corte, Conhecimento e Bastidores**, dividindo-se em **3 Graus de Poder**:
+
+| # | Nome da Crença / Ordem | Grau no Eixo Transversal | Mecânica / Natureza de Poder | Sede Principal & Presença |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | **☀️ Eclésia Áurea** | **GRAU I — GRANDE TEOCRACIA POLÍTICA** *(Peso equiv. Nível 2 / 3A)* | Monarquia Pontifícia, Dízimos, Tribunais de Sangue e Excomunhão | Basílica do Solstício *(Vermer)* · Predominante no Sul/Centro-Sul; presente em todo o continente |
+| 2 | **☦️ Eclésia Antiga** | **GRAU I — GRANDE TEOCRACIA POLÍTICA** *(Peso equiv. Nível 2 / 3A)* | Sínodo de Patriarcas de Manto Negro, Mosteiros-Fortaleza e Moral Boreal | Catedral das Cinzas *(Ruthless)* & Volgrad · Predominante no Norte/Leste; presente em todo o continente |
+| 3 | **🏛️ O Claustro** | **GRAU II — ORDEM DE CORTE E BASTIDORES** *(Peso equiv. Nível 3 / Infiltração)* | Magistros, Lentes, Cirurgiões, Crônicas, Leis e Cartas em cada Castelo | Grande Claustro das Cinzas *(Avernus)* · Pequenos Claustros e Magistros em todas as cortes |
+| 4 | **🔭 A Abóbada** | **GRAU II — ORDEM DE CORTE E BASTIDORES** *(Peso equiv. Nível 3 / Infiltração)* | Áugures Celestes, Cartas de Nascimento de Príncipes, Presságios e Navegação | Grande Abóbada *(Vera-Cruz / Crux & Takht-Sol / Parsa)* · Torres-Abóbada nos castelos e portos |
+| 5 | **🗡️ A Ordem** | **GRAU II — ORDEM DE CORTE E BASTIDORES** *(Peso equiv. Nível 3 / Infiltração)* | Seita Iniciática Oculta, Chantagem, Arquivos Proibidos e "Poda" de Tiranos | Criptas Ocultas *(Avernus, Ruínas de Morvain/Marrow & Garganta/Corvin)* |
+| 6 | **🌙 Sami** | **GRAU III — CRENÇA LIVRE DA TERRA E DO POVO** *(Peso equiv. Nível 5)* | Espiritualidade da Natureza Viva, Pureza contra a Mácula e Santuários | Sem Poder Central · Santuários em Lenha-Funda *(Glaedwyn)*, Costa Leste *(Asahi)* e Bruma *(Baekho)* |
+| 7 | **🍞 A Partilha** | **GRAU III — CRENÇA LIVRE DA TERRA E DO POVO** *(Peso equiv. Nível 5)* | Fé Fraterna 100% Laica, Albergues de Estrada, Hospitais e Moral Popular | Sem Sede Central · Casas de Mesa Aberta na Via Imperial, Halcyon e vilas do continente |
