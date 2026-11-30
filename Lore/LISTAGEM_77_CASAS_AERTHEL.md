@@ -16,7 +16,7 @@
 | 12 | **Casa Cael** | NÍVEL 3A — GRANDE PILAR DE BLOCO | Maior Vassala *(Suserano: Skar)* | Fortaleza da Ressaca (Litoral Sul do Golfo) *(Golfo Oriental)* |
 | 13 | **Casa Coolys** | NÍVEL 4 — CASA MENOR / SUB-VASSALA | Menor Vassala *(Suserano: Kazimir)* | Solar do Lacre (Ruthless) *(Norte)* |
 | 14 | **Casa Cortry** | NÍVEL 3B — CASA MAIOR REGIONAL | Maior Vassala *(Suserano: Kazimir)* | Furna Negra *(Norte)* |
-| 15 | **Casa Corvell** | NÍVEL 3B — CASA MAIOR REGIONAL | Maior Vassala *(Suserano: Grenfall do Grifo)* | Solar de Cinza (antigas terras Thornwall) *(Terras da Coroa)* |
+| 15 | **Casa Corvell** | NÍVEL 3B — CASA MAIOR REGIONAL | Maior Vassala *(Suserano: Grenfall do Grifo)* | Solar de Cinza (antigas terras Thornwall) *(Centro-Sul (Terras Ancestrais))* |
 | 16 | **Casa Corvin** | NÍVEL 4 — CASA MENOR / SUB-VASSALA | Menor Vassala *(Suserano: Prerwall)* | Torre da Vigília Cega (Véu da Garganta) *(Norte)* |
 | 17 | **Casa Crayne** | NÍVEL 3B — CASA MAIOR REGIONAL | Maior Vassala *(Suserano: Grenfall de Vermer)* | Pontes de Alvenaria (Vales de Vermer) *(Terras da Coroa)* |
 | 18 | **Casa Crux** | NÍVEL 3A — GRANDE PILAR DE BLOCO | Maior Vassala *(Suserano: Grenfall do Grifo)* | Solar do Cruzeiro (Cidadela de Vera-Cruz) *(Centro-Sul (Terras Ancestrais))* |
@@ -65,7 +65,7 @@
 | 61 | **Casa Solen** | NÍVEL 4 — CASA MENOR / SUB-VASSALA | Menor Vassala *(Suserano: Rook)* | Ponta das Brumas (Norte do Golfo Oriental) *(Golfo Oriental)* |
 | 62 | **Casa Stroud** | NÍVEL 4 — CASA MENOR / SUB-VASSALA | Menor Vassala *(Suserano: Vallen)* | Docas de Porto Cinza *(Terras Outonais)* |
 | 63 | **Casa Talren** | NÍVEL 3A — GRANDE PILAR DE BLOCO | Maior Vassala *(Suserano: Grenfall do Grifo)* | Minas do Centro-Sul *(Terras da Coroa)* |
-| 64 | **Casa Thornwall** | NÍVEL 4 — CASA MENOR / SUB-VASSALA | Menor Vassala *(Suserano: Kargard)* | Solar da Cinza Fria (Costa Gelada) *(Norte)* |
+| 64 | **Casa Thornwall** | NÍVEL 4 — CASA MENOR / SUB-VASSALA | Menor Vassala *(Suserano: Corvell)* | Reduto do Espinho Seco (Borda Sul de Solar de Cinza) *(Centro-Sul (Terras Ancestrais))* |
 | 65 | **Casa Vaelmont** | NÍVEL 3A — GRANDE PILAR DE BLOCO | Maior Vassala *(Suserano: Grenfall de Vermer)* | Vermer (Pátio dos Editos) *(Terras da Coroa)* |
 | 66 | **Casa Vallen** | NÍVEL 3A — GRANDE PILAR DE BLOCO | Maior Vassala *(Suserano: Kühl)* | Porto Cinza *(Terras Outonais)* |
 | 67 | **Casa Vane** | NÍVEL 4 — CASA MENOR / SUB-VASSALA | Menor Vassala *(Suserano: Kazimir)* | Vau-Vermelho (Ruthless) *(Norte)* |

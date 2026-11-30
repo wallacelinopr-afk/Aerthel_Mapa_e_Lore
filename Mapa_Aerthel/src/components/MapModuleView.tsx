@@ -17,7 +17,7 @@ interface Props {
 const SUB_HOUSE_PINS: SubPin[] = [
   { id: 'vardell', x: 175, y: 235, regionId: 'furna-negra' },
   { id: 'hausen', x: 560, y: 172, regionId: 'basgard' },
-  { id: 'thornwall', x: 672, y: 185, regionId: 'basgard' },
+  { id: 'thornwall', x: 512, y: 762, regionId: 'fortaleza-do-grifo' },
   { id: 'vane', x: 428, y: 280, regionId: 'ruthless' },
   { id: 'hylton', x: 540, y: 255, regionId: 'ruthless' },
   { id: 'coolys', x: 445, y: 222, regionId: 'ruthless' },
