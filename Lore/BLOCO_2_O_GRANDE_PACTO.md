@@ -165,19 +165,39 @@ Desnorteada pelos corredores frios e desconhecidos dos fundos da fortaleza, sem 
 Os mastins de caça, grandes e famintos, farejaram de imediato o sangue fresco que escorria pelas coxas e pernas de Lyra. O maior deles avançou devagar na escuridão, encostando o focinho quente em sua pele e farejando o cheiro metálico. Lyra encostou as costas na pedra gelada e não recuou, não gritou, não ergueu as mãos. Quando os dentes do primeiro cão se fecharam em seu braço, ela não hesitou — apenas aceitou, fechando os olhos enquanto os outros avançavam sobre o sangue. Lyra Kazimir morreu aos **15 invernos e 22 dias**, encontrada ao amanhecer pelos tratadores.
 
 ### A Justiça do Lobo de Gelo e Ferro
-Haldor e Berck Kargard haviam acabado de retornar a Ruthless quando **Elys Freddom** e **Fiodor Prerwall** — que haviam ficado para trás fechando os últimos termos da escolta — irromperam no solar com a notícia trazida em cavalos exaustos.
+Haldor havia acabado de retornar a Ruthless quando **Elys Freddom**, **Fiodor Prerwall** e **Berck Kargard** — que vinham logo atrás fechando os últimos termos da escolta na fronteira — irromperam pelas portas de carvalho do solar com a notícia trazida em cavalos cobertos de espuma e sangue.
 
-Antes que Haldor pudesse terminar de vestir a cota, **Berck Kargard** atravessou o salão como um aríete e acertou o rosto de Haldor com o punho fechado. O golpe derrubou o Protetor do Norte sobre a mesa de pedra. Os guardas da Casa Kazimir desembainharam as lâminas no mesmo segundo, mas Haldor ergueu a mão ensanguentada do chão: *"Ninguém se mexa."* Berck montou sobre o peito do próprio suserano e o espancou sem piedade — punho após punho no rosto, nas costelas, na boca — gritando com a voz rachada de fúria e luto: *"Você jurou no penhasco! Você jurou que nenhuma filha do Norte seria vendida! Você entregou a menina para aquele velho podre!"*
+Fiodor mal conseguiu terminar a frase sobre os canis. O silêncio que caiu sobre o salão de pedra não foi de luto — foi o vácuo antes de uma avalanche.
 
-Haldor não ergueu os braços para se defender. Não devolveu um único soco. Ficou ali no chão frio, cuspindo sangue e recebendo cada golpe como a única penitência honesta que o mundo ainda tinha para lhe dar, até que Elys Freddom e Fiodor Prerwall puxaram Berck pelos ombros. Quando Berck recuou, ofegante e com os nós dos dedos esfolados, Haldor levantou-se devagar, limpou o sangue do queixo com as costas da mão e olhou para o lorde de Basgard com olhos que já não tinham mais nada vivo dentro:
+**Berck Kargard** deu dois passos à frente. O Senhor de Basgard era um homem talhado para a guerra bruta — duro, bárbaro nos campos de batalha, mas visceralmente humano na lealdade. Ele olhara para Haldor como o pilar inabalável do Norte; engolira o próprio orgulho naquele mesmo salão noventa dias antes por confiar no julgamento do suserano, mesmo tendo avisado na cara dele que Lyra tinha apenas quinze invernos. Ver aquela confiança cobrar o preço de uma menina inocente — uma garota que crescera sob os olhos deles e que tinha uma vida inteira de sonhos pela frente, reduzida a carne rasgada por mastins num chão de palha suja — incendiou no peito de Berck a ira cega do sangue traído.
 
-> *"Acabou?"* perguntou Haldor, a voz seca e sem rancor. *"Então sele o cavalo. Não há homem, nem deus, que me faça não matá-lo."*
+Sem aviso, Berck avançou e desferiu um soco brutal direto no rosto de Haldor. O estalo seco de osso contra osso ecoou pelas paredes do solar.
 
-Sem exército nem bandeiras, os quatro senhores do Norte (**Haldor Kazimir**, **Elys Freddom**, **Fiodor Prerwall** e **Berck Kargard**) cavalgaram dias sem trocar o grande corcel frísio de Haldor até os portões da fortaleza Thornwall.
+> *"Eu te avisei naquela maldita mesa, Kazimir!"* rugiu Berck, a voz rasgando a garganta. *"Quinze invernos! Você entregou a nossa menina para os cães do Sul!"*
 
-Markalo apareceu no topo das escadas flanqueado por seus dois filhos adultos — **Robart** (o mais velho, desafiador) e **Tybald** (o mais novo, desdenhoso) — enquanto arqueiros ocupavam as ameias. Mas quando Haldor desmontou e caminhou pelo pátio, os arqueiros travaram: matar o Protetor do Norte significaria guerra total e o fim do Pacto. Diante da frieza absoluta de Haldor, Markalo perdeu o controle e urinou nas próprias vestes de veludo, caindo de joelhos.
+Haldor não levantou os braços. Não recuou um passo. Apenas virou o rosto de volta, o lábio partido escorrendo vermelho sobre o queixo, os olhos parados num vazio absoluto.
 
-Elys e Fiodor imobilizaram os filhos de Markalo. Haldor sacou a espada de **aço negro de Pico de Ferro**:
+Aquele silêncio morto enfureceu Berck mais do que qualquer desculpa. Tomado por uma fúria desesperada, o gigante de Basgard agarrou o gibão do suserano e desferiu mais três golpes violentos — um após o outro, gritando o nome de Lyra a cada impacto — até que o peso do último soco dobrou os joelhos de Haldor e o derrubou sobre as lajes frias do chão. Elys Freddom e Fiodor Prerwall recuaram meio passo, paralisados pelo choque; ninguém no Norte jamais tocara em Haldor Kazimir.
+
+Ofegante, com os nós dos dedos sujos do sangue do próprio senhor e os olhos marejados de ódio e dor, Berck encarou Haldor caído aos seus pés e berrou:
+
+> *"Não vai se defender, verme?!"*
+
+Num único movimento de fúria cega, Berck arrancou a espada larga da bainha e ergueu a lâmina com as duas mãos, pronta para descer sobre o pescoço exposto de Haldor.
+
+No exato instante em que o aço ia cair, Haldor ergueu os olhos do chão. Não havia medo neles. Não havia raiva contra Berck. Havia apenas o gelo negro de um homem cujo espírito já tinha morrido — e uma voz baixa, plana e metálica que cortou o ar da sala:
+
+> *"Não há homem, nem deus, que me faça não matá-lo."*
+
+Berck congelou no ar. A lâmina tremeu a dois dedos da garganta de Haldor enquanto a mente do guerreiro de Basgard travava por um segundo inteiro, tentando processar se o suserano estava falando de matá-lo ali mesmo caso o aço encostasse em sua pele, ou se falava do velho monstro no Sul.
+
+Haldor não esperou resposta. Levantou-se devagar das pedras, virou o rosto e cuspiu um jato espesso de sangue no chão. Sem dizer uma única palavra, ignorando completamente Berck e a espada ainda nua ao seu lado, caminhou direto até o suporte de armas, vestiu a cota de guerra e saiu pelas portas do solar em direção aos estábulos.
+
+Berck permaneceu imóvel por três respirações pesadas, olhando para o sangue de Haldor nas lajes. Depois embainhou a espada com um golpe seco. Sem exército nem bandeiras, os três senhores do Norte (**Elys Freddom**, **Fiodor Prerwall** e **Berck Kargard**) montaram e partiram atrás dele, cavalgando dias sem trocar o grande corcel frísio de Haldor até os portões da fortaleza Thornwall.
+
+Markalo apareceu no topo das escadas flanqueado por seus dois filhos adultos — **Robart** (o mais velho, desafiador) e **Tybald** (o mais novo, desdenhoso) — enquanto arqueiros ocupavam as ameias. Mas quando Haldor desmontou, ainda com o rosto inchado e marcado pelos punhos de Berck, e caminhou pelo pátio, os arqueiros travaram: matar o Protetor do Norte significaria guerra total e o fim do Pacto. Diante da frieza espectral de Haldor, Markalo perdeu o controle e urinou nas próprias vestes de veludo, caindo de joelhos.
+
+Elys, Fiodor e Berck imobilizaram os filhos de Markalo. Haldor sacou a espada de **aço negro de Furna Negra**:
 
 1. Decapitou **Robart Thornwall** (*"Pelo sangue inocente que aqui foi derramado"*).
 2. Decapitou **Tybald Thornwall** (*"Pela alma que aqui foi despedaçada"*).
@@ -197,6 +217,6 @@ Continuou sendo um Grande Senhor — eficiente, justo nas sentenças e implacáv
 
 > *"Elys, eu não quero cães em Ruthless. Os que me sucederem verão se haverá necessidade de tê-los; eu, não."*
 
-Depois daquele dia, Haldor falava pouco. Tudo o que saía de sua boca era política pura — frases curtas, secas, diretas. Não se enfurecia nos conselhos, não chorava nos invernos, não demonstrava alegria diante de nenhuma colheita. Para quem o servia nos corredores de pedra, o Protetor do Norte parecia um ser orgânico sem vida, carne e ossos ocos sustentados apenas pelo dever — até o dia em que partiu do mesmo jeito que governou seus últimos anos: em silêncio.
+Depois daquele dia, porém, a relação do Norte com Haldor jamais voltou a ser a mesma. A confiança cega e calorosa que os vassalos depositavam nele antes de 292 rachou para sempre naquele chão ensanguentado do solar. Haldor tornou-se um lorde administrativamente impecável — suas sentenças eram cirúrgicas, seus celeiros nunca falhavam e nenhuma fronteira cedia um palmo —, mas havia algo profundamente estranho e perturbador em sua presença. Ele falava pouco; tudo o que saía de sua boca era política pura — frases curtas, secas, diretas. Não se enfurecia nos conselhos, não chorava nos invernos, não demonstrava alegria diante de nenhuma colheita. Os próprios lordes que cavalgaram com ele, como Berck Kargard e Fiodor Prerwall, obedeciam-no com respeito rígido, mas não conseguiam mais encará-lo como um semelhante: para quem o servia nos corredores de pedra, o Protetor do Norte deixara de parecer humano — era um ser orgânico sem vida, carne e ossos ocos sustentados apenas pelo dever, até o dia em que partiu do mesmo jeito que governou seus últimos vinte e sete anos: em silêncio absoluto.
 
-E assim o nome **Kazimir** deixou de ser apenas um título no Norte — tornou-se um aviso gravado em ferro e silêncio.
+Seriam necessárias gerações — e a chegada de seus filhos e descendentes, nascidos ainda com as cicatrizes de Lyra, mas capazes de sentir, ouvir e guiar a moral do povo com empatia humana — para curar a fratura daquele dia e restaurar a alma do nome **Kazimir** diante do Norte.
