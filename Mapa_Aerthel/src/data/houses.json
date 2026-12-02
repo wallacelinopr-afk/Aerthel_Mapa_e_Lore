@@ -584,7 +584,7 @@
     "doctrine": "Mercenários Defensivos. Não possuem lealdade nacional. Contratam os melhores guardas para proteger as suas caravanas, mas preferem pagar tributo a lutar. A sua maior arma é o embargo comercial.",
     "shadow": "A Indiferença Moral. Um Zahhir venderá armas a ambos os lados de uma guerra civil, desde que o ouro seja puro. Não se importam com \"causas\", apenas com lucros e equilíbrio de contas.",
     "sigil": {
-      "description": "Uma balança de mercador antiga e detalhada em prata/ferro, perfeitamente equilibrada, dentro de um círculo, sobre fundo negro. Representa o julgamento imparcial do valor.",
+      "description": "Uma balança de mercador em latão antigo tendo uma adaga forjada como eixo central, dentro de um anel gravado e rebitado sobre fundo negro.",
       "shape": "shield",
       "primary": "#7a7f8c"
     },
@@ -1267,7 +1267,7 @@
     "doctrine": "Veneno lento, arquivo de linhagens e proteção pessoal de Lady Rhias e de suas três filhas (Serenya, Namira e Sigrid).",
     "shadow": "Temidos pelos marinheiros de Cabo da Cinza como 'os coveiros de Morvain'; guardam os grimórios médicos e genealógicos que provam os segredos da antiga casa extinta.",
     "sigil": {
-      "description": "Uma ampulheta de vidro negro com areia vermelha sobre fundo cinza-púrpura.",
+      "description": "Um crânio humano cinzelado em ouro velho sobre um anel de ferro-prata rebitado atravessado por uma barra diagonal, sobre fundo negro.",
       "shape": "star",
       "primary": "#7d6880"
     },
@@ -1311,7 +1311,7 @@
     "doctrine": "Canoas de assalto silencioso, redes de afogamento, zarabatanas com toxinas marinhas e armadilhas de estacas submersas.",
     "shadow": "Costume brutal de 'entregar à maré' qualquer espião da Coroa ou cobrador de Kühl capturado nas ilhas, amarrando-os às raízes do mangue na maré baixa.",
     "sigil": {
-      "description": "Três raízes de mangue negras entrelaçadas sobre águas verde-turquesa.",
+      "description": "Duas enguias marinhas em estanho e ferro gasto entrelaçadas em um nó vertical, sobre fundo negro.",
       "shape": "wave",
       "primary": "#527d75"
     },

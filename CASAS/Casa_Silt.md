@@ -9,4 +9,4 @@
 - **Território & Economia:** **Manguezais da Serpente (Ilha Central).** Os Manguezais da Serpente e as salinas de evaporação na ilha central do arquipélago — fonte do sal enviado clandestinamente para Basgard no Acordo na Névoa.
 - **Doutrina Militar:** **Canoas de assalto silencioso, redes de afogamento, zarabatanas com toxinas marinhas e armadilhas de estacas submersas.** 
 - **A "Sombra" da Casa:** **Costume brutal de 'entregar à maré' qualquer espião da Coroa ou cobrador de Kühl capturado nas ilhas, amarrando-os às raízes do mangue na maré baixa.** 
-- **Descrição do Brasão:** Três raízes de mangue negras entrelaçadas sobre águas verde-turquesa. *(Cor Primária: `#527d75` sobre Fundo Negro Absoluto `#000000`)*.
+- **Descrição do Brasão:** Duas enguias marinhas em estanho e ferro gasto entrelaçadas em um nó vertical, sobre fundo negro. *(Cor Primária: `#527d75` sobre Fundo Negro Absoluto `#000000`)*.
