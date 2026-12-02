@@ -134,13 +134,13 @@ Emblema heráldico centralizado da Casa Coolys em metal forjado e cinzelado em a
 ```
 
 ## 14. Casa Cortry (`#8a8f98`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A rugged blackened-iron mountain peak split by a narrow forged copper seam, flanked by two crossed iron blacksmith hammers, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A rugged blackened-iron mountain peak split by a narrow hammered-copper seam, flanked by two crossed iron blacksmith hammers in tarnished steel and dull brass, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Cortry em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um pico montanhoso rústico em ferro negro fendido por uma linha estreita de cobre forjado, ladeado por dois malhos de ferreiro em ferro.
+Emblema heráldico da Casa Cortry sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um pico montanhoso rústico em ferro escuro fendido por uma linha estreita de cobre batido, ladeado por dois malhos de ferreiro em aço oxidado e latão fosco.
 ```
 
 ## 15. Casa Corvell (`#858d99`)
@@ -194,13 +194,13 @@ Emblema heráldico centralizado da Casa Davidon em metal forjado e cinzelado em 
 ```
 
 ## 20. Casa Dornel (`#c7a252`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A solid cast-gold bullion bar gripped tightly between heavy wrought-iron blacksmith tongs, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A solid cast antique-gold bullion bar gripped tightly between heavy wrought-iron blacksmith tongs in tarnished steel, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Dornel em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Uma barra sólida de ouro fundido presa com firmeza por tenazes pesadas de ferreiro em ferro forjado.
+Emblema heráldico da Casa Dornel sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Uma barra sólida de ouro antigo fundido presa com firmeza por tenazes pesadas de ferreiro em aço forjado oxidado.
 ```
 
 ## 21. Casa Draemont (`#8a9a7b`)
@@ -264,13 +264,13 @@ Emblema heráldico centralizado da Casa Freddom em metal forjado e cinzelado em 
 ```
 
 ## 27. Casa Glaedwyn (`#6f8a73`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A weathered bronze pine branch resting horizontally above a heavy double-bitted forged-steel woodsman's axe, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A sculpted antique-bronze pine branch resting horizontally above a heavy double-bitted forged-steel woodsman's axe, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Glaedwyn em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um galho de pinheiro esculpido em bronze envelhecido repousando acima de um machado duplo de lenhador em aço forjado.
+Emblema heráldico da Casa Glaedwyn sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um galho de pinheiro esculpido em bronze antigo repousando acima de um machado duplo de lenhador em aço forjado.
 ```
 
 ## 28. Casa Goldwyn (`#c49a52`)
@@ -434,73 +434,73 @@ Emblema heráldico centralizado da Casa Mafteac em metal forjado e cinzelado em 
 ```
 
 ## 44. Casa Marlow (`#94a3b8`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A solid octagonal medieval stone-iron watchtower overlaid diagonally with a heavy tarnished-silver gatekeeper's key, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A solid octagonal medieval watchtower in weathered pewter-iron overlaid diagonally with a heavy tarnished-silver gatekeeper's key, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Marlow em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Uma torre de vigia octogonal em ferro fosco sobreposta em diagonal por uma chave pesada de carcereiro em prata oxidada.
+Emblema heráldico da Casa Marlow sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Uma torre de vigia octogonal em ferro-estanho gasto sobreposta em diagonal por uma chave pesada de carcereiro em prata oxidada.
 ```
 
 ## 45. Casa Marrow (`#7d6880`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A simple medieval wrought-iron and pewter hourglass with a heavy metal frame and fine engraved sand inside, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A heavy medieval wrought-iron and tarnished-brass hourglass with engraved sand inside, framed inside a riveted iron ring, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Marrow em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Uma ampulheta medieval sóbria em ferro forjado e estanho com armação pesada e areia gravada em relevo.
+Emblema heráldico da Casa Marrow sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Uma ampulheta medieval pesada em ferro forjado e latão oxidado com areia gravada em relevo.
 ```
 
 ## 46. Casa Merrick (`#96a072`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A realistic twisting grapevine branch with leaves and grape clusters cast in dull antique bronze, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A realistic twisting grapevine branch with leaves and heavy grape clusters cast in dull antique bronze and tarnished brass, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Merrick em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um ramo realista de videira com folhas e cachos de uva fundido em bronze antigo fosco.
+Emblema heráldico da Casa Merrick sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um ramo realista de videira com folhas e cachos de uva fundido em bronze antigo fosco e latão oxidado.
 ```
 
 ## 47. Casa Moroz (`#60a5fa`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A massive standing bear sculpted in hammered tarnished silver beneath a modest medieval iron crown, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A massive standing bear sculpted in hammered tarnished silver beneath a modest medieval wrought-iron crown, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Moroz em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um urso maciço erguido sobre as patas traseiras esculpido em prata batida oxidada sob uma coroa medieval sóbria de ferro.
+Emblema heráldico da Casa Moroz sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um urso maciço erguido sobre as patas traseiras esculpido em prata batida oxidada sob uma coroa medieval sóbria de ferro.
 ```
 
 ## 48. Casa Morvain (`#8b6b86`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A simple heavy medieval goblet cast in tarnished bronze with a band of weathered geometric notches around its base, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+An ornate medieval goblet cast in tarnished antique bronze with weathered geometric engravings around its base, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Morvain em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um cálice medieval pesado fundido em bronze envelhecido com uma faixa simples de entalhes geométricos na base.
+Emblema heráldico da Casa Morvain sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um cálice medieval ornamentado fundido em bronze antigo oxidado com entalhes geométricos gastos na base.
 ```
 
 ## 49. Casa Osken (`#b49a6a`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A clean curved desert scimitar blade forged in dull bronze resting horizontally over a smooth sculpted brass ridge, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A clean curved desert sabre blade forged in tarnished steel resting horizontally over a smooth sculpted antique-brass dune ridge, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Osken em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Uma lâmina curva simples de cimitarra forjada em bronze fosco repousando sobre um arco liso de latão.
+Emblema heráldico da Casa Osken sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Uma lâmina curva de sabre forjada em aço oxidado repousando sobre uma crista lisa esculpida em latão antigo.
 ```
 
 ## 50. Casa Oster (`#b89550`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A tightly bound sheaf of ripe wheat cast in matte antique brass resting above two carved pewter river waves, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A tightly bound sheaf of ripe wheat cast in matte antique brass resting above two carved pewter-iron river waves, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Oster em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um feixe atado de espigas de trigo em latão antigo fosco sobre duas ondas simples gravadas em estanho.
+Emblema heráldico da Casa Oster sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um feixe atado de espigas de trigo em latão antigo fosco sobre duas ondas gravadas em ferro-estanho.
 ```
 
 ## 51. Casa Parsa (`#f59e0b`)
@@ -524,53 +524,53 @@ Emblema heráldico centralizado da Casa Prerwall em metal forjado e cinzelado em
 ```
 
 ## 53. Casa Qaydar (`#15803d`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-Two crossed curved steel cavalry sabres beneath a sculpted antique brass date-palm tree, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+Two crossed curved steel cavalry sabres beneath a sculpted antique-brass date-palm tree, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Qaydar em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Dois sabres curvos de cavalaria em aço cruzados sob uma palmeira tamareira esculpida em latão antigo.
+Emblema heráldico da Casa Qaydar sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Dois sabres curvos de cavalaria em aço cruzados sob uma palmeira tamareira esculpida em latão antigo.
 ```
 
 ## 54. Casa Rook (`#7b8c9e`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A realistic albatross seabird in flight cast in matte tarnished silver above two simple wrought-iron waves, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A realistic albatross seabird in flight cast in matte tarnished silver gliding above two carved wrought-iron ocean waves, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Rook em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um albatroz realista em voo fundido em prata oxidada fosca sobre duas ondas simples em ferro forjado.
+Emblema heráldico da Casa Rook sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um albatroz realista em voo fundido em prata oxidada fosca sobre duas ondas esculpidas em ferro forjado.
 ```
 
 ## 55. Casa Saiget (`#7d8594`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A clenched medieval articulated plate-iron war gauntlet forged in dark weathered steel, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A clenched medieval articulated plate-iron war gauntlet forged in dark weathered steel with riveted knuckles, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Saiget em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Uma manopla medieval articulada fechada forjada em aço escuro envelhecido e rebitado.
+Emblema heráldico da Casa Saiget sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Uma manopla medieval articulada fechada forjada em aço escuro gasto e rebitado.
 ```
 
 ## 56. Casa Serrett (`#b5695b`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-Two crossed medieval tournament lances in dull brass overlaid on a heavy forged-iron woodsman's axe, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+Two crossed medieval tournament lances in dull antique brass overlaid on a heavy forged-iron woodsman's axe, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Serrett em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Duas lanças medievais de justa em latão fosco cruzadas sobre um machado pesado de ferro forjado.
+Emblema heráldico da Casa Serrett sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Duas lanças medievais de justa em latão fosco cruzadas sobre um machado pesado de ferro forjado.
 ```
 
 ## 57. Casa Silt (`#527d75`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-Three intertwined gnarled mangrove tree roots sculpted in blackened cast iron, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+Three intertwined gnarled mangrove tree roots sculpted in blackened cast iron and weathered pewter, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Silt em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Três raízes retorcidas de mangue entrelaçadas esculpidas em ferro fundido negro.
+Emblema heráldico da Casa Silt sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Três raízes retorcidas de mangue entrelaçadas esculpidas em ferro fundido negro e estanho gasto.
 ```
 
 ## 58. Casa Skalmark (`#5f8f8a`)
@@ -604,33 +604,33 @@ Emblema heráldico centralizado da Casa Solayne em metal forjado e cinzelado em 
 ```
 
 ## 61. Casa Solen (`#c27d4e`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A solid octagonal basalt-iron lighthouse column topped by a simple wrought-iron brazier basket, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A solid octagonal basalt-iron lighthouse column topped by a simple wrought-iron brazier basket (unlit, pure forged metal), set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Solen em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um pilar octogonal sólido de ferro-basalto encimado por um cesto simples de farol em ferro forjado.
+Emblema heráldico da Casa Solen sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um pilar octogonal sólido de ferro-basalto encimado por um cesto simples de farol em ferro forjado (apenas metal, sem fogo).
 ```
 
 ## 62. Casa Stroud (`#7d8f99`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A heavy rusted-iron dockworker's cargo hook crossed diagonally with a simple wrought-iron port key, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A heavy rusted-iron dockworker's cargo hook crossed diagonally with a simple wrought-iron port key, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Stroud em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um gancho pesado de estiva em ferro envelhecido cruzado em diagonal com uma chave portuária simples de ferro.
+Emblema heráldico da Casa Stroud sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um gancho pesado de estiva em ferro envelhecido cruzado em diagonal com uma chave portuária simples de ferro.
 ```
 
 ## 63. Casa Talren (`#a87c5a`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A realistic medieval miner's iron pickaxe with a cracked wooden-textured bronze handle, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A realistic medieval miner's forged-iron pickaxe with a cracked antique-bronze handle, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Talren em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Uma picareta realista de minerador medieval em ferro forjado com cabo de bronze texturizado rachado.
+Emblema heráldico da Casa Talren sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Uma picareta realista de minerador medieval em ferro forjado com cabo em bronze antigo rachado.
 ```
 
 ## 64. Casa Thornwall (`#7a7f8c`)
@@ -654,33 +654,33 @@ Emblema heráldico da Casa Vaelmont em relevo metálico medieval realista e fosc
 ```
 
 ## 66. Casa Vallen (`#9c8a5c`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-Two heavy matching medieval treasury keys cast in weathered antique bronze and crossed diagonally, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+Two heavy matching medieval treasury keys cast in weathered antique bronze and crossed diagonally, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Vallen em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Duas chaves pesadas de tesouraria medieval fundidas em bronze antigo envelhecido e cruzadas em diagonal.
+Emblema heráldico da Casa Vallen sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Duas chaves pesadas de tesouraria medieval fundidas em bronze antigo envelhecido e cruzadas em diagonal.
 ```
 
 ## 67. Casa Vane (`#7a7f8c`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A straight forged-steel medieval dagger driven vertically through an anatomical iron heart encircled by simple iron briars, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A straight forged-steel medieval dagger driven vertically through an anatomical blackened-iron heart encircled by iron briars, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Vane em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Uma adaga medieval reta de aço cravada verticalmente em um coração de ferro negro cercado por espinhos simples.
+Emblema heráldico da Casa Vane sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Uma adaga medieval reta de aço cravada verticalmente em um coração de ferro negro cercado por espinhos de ferro.
 ```
 
 ## 68. Casa Vardell (`#7a7f8c`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A realistic medieval brass mariner's astrolabe ring with an alidade pointer, resting above a simple carved iron wave, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A realistic medieval antique-brass mariner's astrolabe ring with an alidade pointer resting above a carved iron wave, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Vardell em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um astrolábio náutico medieval realista em latão com ponteiro central, repousando sobre uma onda simples em ferro.
+Emblema heráldico da Casa Vardell sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um astrolábio náutico medieval realista em latão antigo com ponteiro central repousando sobre uma onda de ferro.
 ```
 
 ## 69. Casa Varn (`#5a828a`)
@@ -694,23 +694,23 @@ Emblema heráldico da Casa Varn em relevo metálico medieval realista e fosco (s
 ```
 
 ## 70. Casa Vashar (`#7a7f8c`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-Two crossed curved forged-steel scimitars overlaid on a simple engraved flat antique-bronze disc, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+Two crossed curved forged-steel scimitars overlaid on a flat engraved antique-bronze solar disc, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Vashar em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Duas cimitarras curvas de aço forjado cruzadas sobre um disco liso gravado em bronze antigo fosco.
+Emblema heráldico da Casa Vashar sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Duas cimitarras curvas de aço forjado cruzadas sobre um disco solar liso gravado em bronze antigo fosco.
 ```
 
 ## 71. Casa Velkor (`#9e6b63`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A heavy forged-iron whaling harpoon crossed diagonally with a realistic weathered-iron ship's anchor, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A heavy forged-iron whaling harpoon crossed diagonally with a realistic weathered-iron ship's anchor, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Velkor em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um arpão baleeiro pesado de ferro forjado cruzado em diagonal com uma âncora marítima realista em ferro.
+Emblema heráldico da Casa Velkor sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um arpão baleeiro pesado de ferro forjado cruzado em diagonal com uma âncora marítima realista em ferro.
 ```
 
 ## 72. Casa Volya (`#eab308`)
@@ -724,13 +724,13 @@ Emblema heráldico da Casa Volya em relevo metálico medieval realista e fosco (
 ```
 
 ## 73. Casa Voss (`#a68c59`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A sturdy eight-spoked medieval wooden-textured bronze wagon wheel flanked by two simple sculpted pewter wings, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A sturdy eight-spoked medieval antique-bronze wagon wheel flanked by two sculpted tarnished-pewter wings, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Voss em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Uma roda de carroça medieval de oito raios em bronze fosco ladeada por duas asas simples em estanho.
+Emblema heráldico da Casa Voss sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Uma roda de carroça medieval de oito raios em bronze antigo ladeada por duas asas esculpidas em estanho oxidado.
 ```
 
 ## 74. Casa Vultur (`#9aa3b2`)
@@ -744,23 +744,23 @@ Emblema heráldico centralizado da Casa Vultur em metal forjado e cinzelado em a
 ```
 
 ## 75. Casa Zahhir (`#7a7f8c`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A realistic medieval merchant's hanging balance scale cast in tarnished silver and iron, enclosed in a plain metal ring, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A realistic antique-brass merchant's hanging balance scale whose central pillar is a forged dagger, enclosed in an engraved riveted brass ring, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Zahhir em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Uma balança medieval realista de mercador em prata oxidada e ferro, perfeitamente equilibrada dentro de um anel liso.
+Emblema heráldico da Casa Zahhir sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Uma balança medieval de mercador em latão antigo cujo eixo central é uma adaga forjada, dentro de um anel gravado e rebitado.
 ```
 
 ## 76. Casa Zaydan (`#fbbf24`)
-**Inglês (Recomendado — Realista & Sóbrio):**
+**Inglês (Essência Medalhão Forjado):**
 ```text
-A realistic peregrine falcon with spread wings cast in matte antique gold holding a plain smooth hammered-silver sphere, realistic museum-grade medieval forged metal relief, matte tarnished metal textures with subtle chisel marks and natural wear, soft natural studio side-lighting (no glow, no fire, no magic, no neon), centered heraldic emblem isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A realistic peregrine falcon with spread wings cast in matte antique gold holding a plain smooth hammered-silver sphere, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Zaydan em relevo metálico medieval realista e fosco (sem brilho mágico, sem fogo, sem efeitos irreais), marcas naturais de forja e cinzel, iluminação lateral sóbria, símbolo isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um falcão peregrino realista de asas abertas fundido em ouro antigo fosco segurando uma esfera lisa de prata batida.
+Emblema heráldico da Casa Zaydan sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Um falcão peregrino realista de asas abertas fundido em ouro antigo fosco segurando uma esfera lisa de prata batida.
 ```
 
 ## 77. Casa Zhouti (`#7fa39b`)
