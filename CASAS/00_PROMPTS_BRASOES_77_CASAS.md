@@ -194,13 +194,13 @@ Emblema heráldico centralizado da Casa Davidon em metal forjado e cinzelado em 
 ```
 
 ## 20. Casa Dornel (`#c7a252`)
-**Inglês (Essência Medalhão Forjado):**
+**Inglês (Essência Medalhão Forjado — Novo):**
 ```text
-A solid cast antique-gold bullion bar gripped tightly between heavy wrought-iron blacksmith tongs in tarnished steel, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
+A rough jagged chunk of dark iron ore split by a raw natural vein of unrefined dull gold, flanked below by two crossed heavy forged-iron mining sledges, set on a circular weathered dark forged-iron medallion plate with a riveted raised rim, battle-worn scratches, subtle rust patina and chisel marks, high-relief tarnished metal craftsmanship, soft directional studio lighting (no glow, no fire, no magic, no neon), isolated on a pure pitch-black background (#000000), no shield frame, no banner cloth, no text, 1:1 aspect ratio
 ```
 **Português:**
 ```text
-Emblema heráldico da Casa Dornel sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Uma barra sólida de ouro antigo fundido presa com firmeza por tenazes pesadas de ferreiro em aço forjado oxidado.
+Emblema heráldico da Casa Dornel sobre um medalhão circular de ferro escuro forjado e gasto por batalhas (com aro rebitado, arranhões, pontos sutis de ferrugem e marcas de cinzel), alto-relevo metálico oxidado realista, iluminação lateral sóbria (sem brilho mágico, sem fogo, sem néon), isolado sobre fundo preto absoluto (#000000), sem escudo, sem tecido, sem texto, proporção 1:1: Uma rocha bruta de minério escuro fendida por um veio natural de ouro fosco, com dois martelos pesados de mineração em ferro forjado cruzados na base.
 ```
 
 ## 21. Casa Draemont (`#8a9a7b`)
