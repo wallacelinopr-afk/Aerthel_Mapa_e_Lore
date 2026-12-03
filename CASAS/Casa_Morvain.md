@@ -9,4 +9,4 @@
 - **Território & Economia:** **Extinta (Cabo da Cinza).** Perderam as suas terras físicas. Atualmente, a Casa existe como uma "entidade parasita/simbiótica" dentro da Casa Skar, através de Lady Rhias. O seu recurso é o conhecimento oculto.
 - **Doutrina Militar:** **Guerra Psicológica e Ritualística.** Historicamente, usavam guerreiros "enlouquecidos" por poções. Hoje, a sua arma é o medo supersticioso que o seu nome evoca e o uso de venenos e alucinógenos.
 - **A "Sombra" da Casa:** **Loucura.** A proximidade com o oculto e a obsessão com a pureza do sangue frequentemente resultam em instabilidade mental e tendências autodestrutivas.
-- **Descrição do Brasão:** Um cálice dourado ornamentado, transbordando um líquido vermelho espesso (sangue) que escorre, cercado por um círculo de runas antigas indecifráveis. *(Cor Primária: `#8b6b86` sobre Fundo Negro Absoluto `#000000`)*.
+- **Descrição do Brasão:** Um crânio humano cinzelado em ouro velho sobre um anel de ferro-prata rebitado atravessado por uma barra diagonal, sobre fundo negro absoluto. *(Cor Primária: `#8b6b86` sobre Fundo Negro Absoluto `#000000`)*.

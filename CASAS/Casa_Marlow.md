@@ -9,4 +9,4 @@
 - **Território & Economia:** **Vermer (Portões Octogonais).** Portões Octogonais, pontes levadiças do fosso real e quartéis de vigília de Vermer.
 - **Doutrina Militar:** **Besteiros de muralha, lanceiros urbanos e controle rigoroso de salvo-condutos.** 
 - **A "Sombra" da Casa:** **Cobram subornos discretos para acelerar inspeções de mercadores noturnos.** 
-- **Descrição do Brasão:** Uma torre octogonal de ferro negro com chave cruzada sobre campo cinza-ardósia. *(Cor Primária: `#94a3b8` sobre Fundo Negro Absoluto `#000000`)*.
+- **Descrição do Brasão:** Uma torre octogonal de aço claro com detalhes dourados e ponta de lança ao centro, suspensa dentro de um anel circular de aço rebitado em ouro, sobre fundo negro absoluto. *(Cor Primária: `#94a3b8` sobre Fundo Negro Absoluto `#000000`)*.

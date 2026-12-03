@@ -122,7 +122,7 @@
     "doctrine": "Cavalaria Ligeira de Clareira, Besteiros de Galho e Guerra de Fronteira. Força feudal completa de ginetes rápidos e arqueiros silenciosos que transformam qualquer estrada florestal em um corredor de abate.",
     "shadow": "Os Tribunais de Raiz. Dentro de suas divisas ignoram o código de leis de Vermer, julgando crimes de sangue e disputas de família sob costumes pré-Pacto cujos condenados jamais são encontrados.",
     "sigil": {
-      "description": "Um galho seco de pinheiro-negro gotejando três lágrimas de resina âmbar sobre um machado de duas lâminas fincado em campo verde-escuro.",
+      "description": "Um pinheiro ancestral simétrico esculpido em prata e ouro antigo entrelaçado com nós contínuos nas ramagens, isolado sobre fundo negro absoluto.",
       "shape": "tree",
       "primary": "#6f8a73"
     },
@@ -144,7 +144,7 @@
     "doctrine": "Guerra Psicológica e Ritualística. Historicamente, usavam guerreiros \"enlouquecidos\" por poções. Hoje, a sua arma é o medo supersticioso que o seu nome evoca e o uso de venenos e alucinógenos.",
     "shadow": "Loucura. A proximidade com o oculto e a obsessão com a pureza do sangue frequentemente resultam em instabilidade mental e tendências autodestrutivas.",
     "sigil": {
-      "description": "Um cálice dourado ornamentado, transbordando um líquido vermelho espesso (sangue) que escorre, cercado por um círculo de runas antigas indecifráveis.",
+      "description": "Um crânio humano cinzelado em ouro velho sobre um anel de ferro-prata rebitado atravessado por uma barra diagonal, sobre fundo negro absoluto.",
       "shape": "star",
       "primary": "#8b6b86"
     },
@@ -276,7 +276,7 @@
     "doctrine": "Barões Couraçados, Besteiros de Cerco e Sapadores de Rocha. Nobreza menor pesadamente blindada, acostumada a combates em encostas estreitas, apoiada por engenheiros que solapam muralhas inimigas por baixo.",
     "shadow": "A Arrogância do Sangue Materno e os Poços de Dívida. Cobram privilégios constantes em Ruthless por serem os avós maternos da linhagem Kazimir pós-Haldor, enquanto prendem famílias camponesas por gerações em dívidas de inverno pagas nas galerias fundas.",
     "sigil": {
-      "description": "Uma montanha negra fendida ao meio por um veio vertical de ferro incandescente rubro-alaranjado, ladeada por dois malhos quebrados sobre campo cinza-fuligem.",
+      "description": "Uma montanha bruta de ferro escuro fendido ao meio por um veio vertical de cobre batido, sobre um medalhão circular de ferro rebitado e gasto por batalhas, em fundo negro absoluto.",
       "shape": "anvil",
       "primary": "#8a8f98"
     },
@@ -717,7 +717,7 @@
     "doctrine": "Cavalaria leve de escolta e milícias de estrada.",
     "shadow": "Endividamento silencioso com o Banco Kühl em troca de proteção política.",
     "sigil": {
-      "description": "Um ramo de videira dourada sobre fundo escuro.",
+      "description": "Um ramo realista de videira com folhas e cachos de uva em alto-relevo de estanho e prata oxidada sobre um medalhão circular arranhado e rebitado, em fundo negro absoluto.",
       "shape": "wheat",
       "primary": "#96a072"
     },
@@ -827,7 +827,7 @@
     "doctrine": "Besteiros de muralha, lanceiros urbanos e controle rigoroso de salvo-condutos.",
     "shadow": "Cobram subornos discretos para acelerar inspeções de mercadores noturnos.",
     "sigil": {
-      "description": "Uma torre octogonal de ferro negro com chave cruzada sobre campo cinza-ardósia.",
+      "description": "Uma torre octogonal de aço claro com detalhes dourados e ponta de lança ao centro, suspensa dentro de um anel circular de aço rebitado em ouro, sobre fundo negro absoluto.",
       "shape": "tower",
       "primary": "#94a3b8"
     },
@@ -937,7 +937,7 @@
     "doctrine": "Besteiros de escolta blindada e defesa de galerias subterrâneas com grades e armadilhas de fumaça.",
     "shadow": "Pulmões queimados por vapores de mercúrio e chumbo nas fundições, e rumores de que cunham partidas não registradas para os cofres privados de Alvaron Kühl.",
     "sigil": {
-      "description": "Um lingote de ouro incandescente preso por tenazes de ferro sobre fundo negro.",
+      "description": "Uma rocha bruta de minério escuro fendida por um veio de ouro nativo, cruzada na base por dois martelos de mineração em ferro forjado sobre medalhão rebitado de ferro gasto, em fundo negro absoluto.",
       "shape": "anvil",
       "primary": "#c7a252"
     },
@@ -1267,7 +1267,7 @@
     "doctrine": "Veneno lento, arquivo de linhagens e proteção pessoal de Lady Rhias e de suas três filhas (Serenya, Namira e Sigrid).",
     "shadow": "Temidos pelos marinheiros de Cabo da Cinza como 'os coveiros de Morvain'; guardam os grimórios médicos e genealógicos que provam os segredos da antiga casa extinta.",
     "sigil": {
-      "description": "Um crânio humano cinzelado em ouro velho sobre um anel de ferro-prata rebitado atravessado por uma barra diagonal, sobre fundo negro.",
+      "description": "Uma ampulheta pesada de ferro forjado gasto e latão oxidado dentro de um anel circular de ferro rebitado e arranhado, sobre fundo negro absoluto.",
       "shape": "star",
       "primary": "#7d6880"
     },

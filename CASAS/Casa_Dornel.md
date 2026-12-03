@@ -9,4 +9,4 @@
 - **Território & Economia:** **Minas Rubras (Encostas de Solar Outonal).** Minas Rubras e as casas de fundição fortificadas nas encostas a nordeste de Solar Outonal.
 - **Doutrina Militar:** **Besteiros de escolta blindada e defesa de galerias subterrâneas com grades e armadilhas de fumaça.** 
 - **A "Sombra" da Casa:** **Pulmões queimados por vapores de mercúrio e chumbo nas fundições, e rumores de que cunham partidas não registradas para os cofres privados de Alvaron Kühl.** 
-- **Descrição do Brasão:** Um lingote de ouro incandescente preso por tenazes de ferro sobre fundo negro. *(Cor Primária: `#c7a252` sobre Fundo Negro Absoluto `#000000`)*.
+- **Descrição do Brasão:** Uma rocha bruta de minério escuro fendida por um veio de ouro nativo, cruzada na base por dois martelos de mineração em ferro forjado sobre medalhão rebitado de ferro gasto, em fundo negro absoluto. *(Cor Primária: `#c7a252` sobre Fundo Negro Absoluto `#000000`)*.

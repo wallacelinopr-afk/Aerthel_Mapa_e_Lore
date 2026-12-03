@@ -9,4 +9,4 @@
 - **Território & Economia:** **Solar da Bruma (Borda das Ruínas de Morvain).** Solar da Bruma, um pequeno feudo murado nas terras pantanosas adjacentes às Ruínas Francas de Morvain.
 - **Doutrina Militar:** **Veneno lento, arquivo de linhagens e proteção pessoal de Lady Rhias e de suas três filhas (Serenya, Namira e Sigrid).** 
 - **A "Sombra" da Casa:** **Temidos pelos marinheiros de Cabo da Cinza como 'os coveiros de Morvain'; guardam os grimórios médicos e genealógicos que provam os segredos da antiga casa extinta.** 
-- **Descrição do Brasão:** Um crânio humano cinzelado em ouro velho sobre um anel de ferro-prata rebitado atravessado por uma barra diagonal, sobre fundo negro. *(Cor Primária: `#7d6880` sobre Fundo Negro Absoluto `#000000`)*.
+- **Descrição do Brasão:** Uma ampulheta pesada de ferro forjado gasto e latão oxidado dentro de um anel circular de ferro rebitado e arranhado, sobre fundo negro absoluto. *(Cor Primária: `#7d6880` sobre Fundo Negro Absoluto `#000000`)*.

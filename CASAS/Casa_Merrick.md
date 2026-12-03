@@ -9,4 +9,4 @@
 - **Território & Economia:** **Alameda.** Vales dourados de Alameda: celeiro, vinhedos e cavalarias das Terras Outonais.
 - **Doutrina Militar:** **Cavalaria leve de escolta e milícias de estrada.** 
 - **A "Sombra" da Casa:** **Endividamento silencioso com o Banco Kühl em troca de proteção política.** 
-- **Descrição do Brasão:** Um ramo de videira dourada sobre fundo escuro. *(Cor Primária: `#96a072` sobre Fundo Negro Absoluto `#000000`)*.
+- **Descrição do Brasão:** Um ramo realista de videira com folhas e cachos de uva em alto-relevo de estanho e prata oxidada sobre um medalhão circular arranhado e rebitado, em fundo negro absoluto. *(Cor Primária: `#96a072` sobre Fundo Negro Absoluto `#000000`)*.
